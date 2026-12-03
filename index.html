@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20352e">
+  <meta name="description" content="Explore Yosemite and Joshua Tree in 3D, plan a personal route, and discover stories along the trail.">
+  <link rel="canonical" href="https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/">
+  <title>TrailScape</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color: #20352e; background: #f5f3eb; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+    main { max-width: 30rem; margin: 2rem; }
+    h1 { font-size: clamp(2rem, 8vw, 4rem); font-weight: 500; letter-spacing: -0.045em; margin: 0; }
+    p { margin: .6rem 0 1.4rem; }
+    a { color: #fff; background: #24483b; border-radius: .45rem; display: inline-block; padding: .65rem 1rem; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #97512a; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TrailScape</h1>
+    <p>Explore Yosemite and Joshua Tree in 3D and plan your own walk.</p>
+    <a id="open" href="https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/">Open TrailScape</a>
+  </main>
+  <script>
+    const link = document.getElementById("open");
+    const destination = new URL(link.href);
+    const incoming = new URLSearchParams(window.location.search);
+    for (const key of ["e", "view", "walk", "stop"]) {
+      if (incoming.has(key)) destination.searchParams.set(key, incoming.get(key));
+    }
+    link.href = destination.href;
+    window.location.replace(destination.href);
+  </script>
+</body>
+</html>
