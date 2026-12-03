@@ -3,35 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#20352e">
-  <meta name="description" content="Explore Yosemite and Joshua Tree in 3D, plan a personal route, and discover stories along the trail.">
-  <link rel="canonical" href="https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/">
-  <title>TrailScape</title>
+  <meta name="theme-color" content="#f5f3eb">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Explore Yosemite and Joshua Tree in 3D, plan a personal walk, and discover stories along the trail.">
+  <link rel="canonical" href="https://liccaxiang716.github.io/TrailScape/">
+  <link rel="icon" href="https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/pages-static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site" crossorigin>
+  <title>TrailScape — Explore the landscape</title>
   <style>
-    :root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color: #20352e; background: #f5f3eb; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
-    main { max-width: 30rem; margin: 2rem; }
-    h1 { font-size: clamp(2rem, 8vw, 4rem); font-weight: 500; letter-spacing: -0.045em; margin: 0; }
-    p { margin: .6rem 0 1.4rem; }
-    a { color: #fff; background: #24483b; border-radius: .45rem; display: inline-block; padding: .65rem 1rem; text-decoration: none; }
-    a:focus-visible { outline: 3px solid #97512a; outline-offset: 3px; }
+    @font-face { font-family: "DM Sans"; src: url("https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/pages-static/fonts/dm-sans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+    #trail-opening { margin: 0; padding: 12vh 7vw; color: #20352e; font: 1rem/1.5 "DM Sans", system-ui, sans-serif; }
+    #trail-opening h1 { font-size: 2rem; font-weight: 550; letter-spacing: -.045em; margin: 0; }
+    #trail-opening p { margin: .4rem 0; }
+    #trail-opening button { font: inherit; border: 0; border-radius: .5rem; padding: .65rem 1rem; color: white; background: #24483b; cursor: pointer; }
   </style>
 </head>
 <body>
-  <main>
-    <h1>TrailScape</h1>
-    <p>Explore Yosemite and Joshua Tree in 3D and plan your own walk.</p>
-    <a id="open" href="https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/">Open TrailScape</a>
-  </main>
-  <script>
-    const link = document.getElementById("open");
-    const destination = new URL(link.href);
-    const incoming = new URLSearchParams(window.location.search);
-    for (const key of ["e", "view", "walk", "stop"]) {
-      if (incoming.has(key)) destination.searchParams.set(key, incoming.get(key));
+  <div id="root">
+    <main id="trail-opening">
+      <h1>TrailScape</h1>
+      <p id="opening-status" role="status">Opening the landscape…</p>
+      <button id="opening-retry" type="button" hidden>Try again</button>
+      <noscript>Enable JavaScript to explore the interactive trail maps.</noscript>
+    </main>
+  </div>
+  <script type="module">
+    const release = new URL("https://trailscape-living-atlas-licca.patientgoose2.chatgpt.site/pages-static/");
+    const asset = (path, extension) => {
+      if (typeof path !== "string" || !/^assets\/[a-zA-Z0-9_.-]+$/.test(path) || !path.endsWith(extension)) {
+        throw new Error("Invalid TrailScape release asset");
+      }
+      return new URL(path, release).href;
+    };
+    function loadStyle(href) {
+      return new Promise((resolve, reject) => {
+        const link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.crossOrigin = "anonymous";
+        link.onload = resolve;
+        link.onerror = reject;
+        link.href = href;
+        document.head.append(link);
+      });
     }
-    link.href = destination.href;
-    window.location.replace(destination.href);
+    try {
+      const response = await fetch(new URL("entry.json", release), {credentials: "omit", cache: "no-cache"});
+      if (!response.ok) throw new Error("App release unavailable");
+      const entry = await response.json();
+      const script = asset(entry.module, ".js");
+      await Promise.all(entry.styles.map(path => loadStyle(asset(path, ".css"))));
+      await import(script);
+    } catch {
+      const status = document.getElementById("opening-status");
+      const retry = document.getElementById("opening-retry");
+      if (status && retry) {
+        status.textContent = "The landscape couldn’t load. Check your connection and try again.";
+        retry.hidden = false;
+        retry.addEventListener("click", () => location.reload());
+      }
+    }
   </script>
 </body>
 </html>
