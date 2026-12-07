@@ -1,0 +1,24 @@
+/* Keep the illustrated map and sidebar together. On small screens the map stays first. */
+.app-shell .discover-action-jump {display:none;}
+.app-shell .discover-action {scroll-margin-block:1rem; outline-offset:.3rem;}
+.app-shell .discover-action .next-up {margin:.9rem 0 .3rem;}
+.app-shell .discover-action .next-up + h2 {margin:.35rem 0 .8rem;}
+.app-shell .discover-action .prototype-control {margin-top:.65rem;}
+.app-shell .story-stop-detail {margin-top:.45rem; padding:0;}
+.app-shell .story-stop-detail > summary {min-height:2.75rem; padding:.55rem 0; gap:.6rem;}
+.app-shell .story-stop-detail p {margin:.15rem 0 .8rem; font-size:1rem; line-height:1.5;}
+.app-shell .discover-story-list {margin:0; padding:0; list-style:none;}
+.app-shell .discover-story-list button {min-height:2.7rem; margin:0;}
+.app-shell .discover-practice-link {min-height:2.75rem; margin:.55rem 0 0;}
+.app-shell .explore-page[data-view="trail"] .trail-panel {animation:none; opacity:1;}
+.app-shell .explore-page[data-view="trail"] .floating-card:focus:not(:focus-visible) {outline:none;}
+.app-shell .explore-page[data-view="trail"] .landscape-stage :is(.discovery-card,.locked-card) {animation:none; opacity:1; overflow-y:auto; overscroll-behavior:contain; max-height:calc(100% - 6rem);}
+@media screen and (max-width:900px) {
+  .app-shell .explore-page .discover-action-jump {display:inline-flex; gap:.5rem; align-items:center; margin:0 0 .7rem; min-height:2.75rem; text-align:left;}
+}
+
+@media screen and (max-width:680px) {
+  .app-shell .explore-page[data-view="trail"] .landscape-stage :is(.discovery-card,.locked-card) {
+    position:absolute; inset:1rem .75rem auto; width:auto; max-height:calc(100% - 2rem); z-index:48;
+  }
+}

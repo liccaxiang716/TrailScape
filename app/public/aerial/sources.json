@@ -1,0 +1,1063 @@
+{
+  "schemaVersion": 2,
+  "title": "Registered USDA NAIP aerial imagery",
+  "attribution": "USDA NAIP / USGS The National Map",
+  "license": "Public domain, United States",
+  "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+  "licenseVerificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+  "documentationURL": "https://www.usgs.gov/tools/download-data-maps-national-map",
+  "generatedAt": "2026-12-02T05:02:02.067Z",
+  "notes": [
+    "Aerial orthophotos are geographic source imagery, not generated illustrations and not live conditions.",
+    "Each texture uses exactly the existing USGS elevation-grid WGS84 outer-edge bounds. No terrain footprint was changed.",
+    "Images were exported in EPSG:4326 with aspect-ratio adjustment disabled and server extents verified against all four requested edges.",
+    "Columns run west to east; rows run north to south. Existing mesh UVs use u=(longitude-west)/(east-west),v=(latitude-south)/(north-south).",
+    "Original image exports are cached outside the source checkout. Product WebP textures are uniformly downsampled over that same entire extent; they are never cropped or shifted."
+  ],
+  "areas": {
+    "joshua-mastodon-peak": {
+      "id": "joshua-mastodon-peak",
+      "boundsLonLat": [
+        -115.815118285185,
+        33.730129841624,
+        -115.796364714815,
+        33.743385958376
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 1734.133,
+      "groundHeightMeters": 1474.013,
+      "approxGroundSampleDistanceMeters": {
+        "x": 1.129,
+        "y": 1.1286
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-115.815118285185%2C33.730129841624%2C-115.796364714815%2C33.743385958376&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-115.815118285185%2C33.730129841624%2C-115.796364714815%2C33.743385958376&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B15435%2C15436%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            15435,
+            15436
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 15435,
+            "Name": "m_3311518_ne_11_060_20220420",
+            "Year": 2022,
+            "acquisition_date": 1650412800000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3226099"
+          },
+          {
+            "OBJECTID": 15436,
+            "Name": "m_3311518_nw_11_060_20220420",
+            "Year": 2022,
+            "acquisition_date": 1650412800000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3226100"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:58:56.390921+00:00",
+        "rawImageSHA256": "d2c301534dec70b3b41c80033b2951bdab6e449145060c2400720c75c50ab03f"
+      },
+      "serverExtent": {
+        "xmin": -115.815118285185,
+        "ymin": 33.730129841624,
+        "xmax": -115.796364714815,
+        "ymax": 33.743385958376,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/joshua-mastodon-peak.webp",
+      "miniTextureURL": "/aerial/joshua-mastodon-peak-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "ca917de6d9f2b72ad3d743a344a861899991d7975d741aa04f16fc378ed93758",
+        "bytes": 569140,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 73720,
+          "sha256": "1010e7f2509f37d3391ad4b656e41ed5dc0aa16b5bd66e46010abe40d9d8814c"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          19.331,
+          19.132,
+          20.013
+        ]
+      }
+    },
+    "joshua-ryan-mountain": {
+      "id": "joshua-ryan-mountain",
+      "boundsLonLat": [
+        -116.150004890799,
+        33.983823324721,
+        -116.120055459201,
+        34.004929545279
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 2761.064,
+      "groundHeightMeters": 2346.905,
+      "approxGroundSampleDistanceMeters": {
+        "x": 1.7976,
+        "y": 1.797
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-116.150004890799%2C33.983823324721%2C-116.120055459201%2C34.004929545279&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-116.150004890799%2C33.983823324721%2C-116.120055459201%2C34.004929545279&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B15647%2C15652%2C16821%2C16826%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            15647,
+            15652,
+            16821,
+            16826
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 15647,
+            "Name": "m_3311607_ne_11_060_20220415",
+            "Year": 2022,
+            "acquisition_date": 1649980800000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3226312"
+          },
+          {
+            "OBJECTID": 15652,
+            "Name": "m_3311608_nw_11_060_20220415",
+            "Year": 2022,
+            "acquisition_date": 1649980800000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3226317"
+          },
+          {
+            "OBJECTID": 16821,
+            "Name": "m_3411663_se_11_060_20220428",
+            "Year": 2022,
+            "acquisition_date": 1651104000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3227483"
+          },
+          {
+            "OBJECTID": 16826,
+            "Name": "m_3411664_sw_11_060_20220428",
+            "Year": 2022,
+            "acquisition_date": 1651104000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3227488"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:05.467280+00:00",
+        "rawImageSHA256": "8eef04a5a4f7a185aeb065d95fadcd8720cc4ab1775ddea95dc882c44df16bf7"
+      },
+      "serverExtent": {
+        "xmin": -116.150004890799,
+        "ymin": 33.983823324721,
+        "xmax": -116.120055459201,
+        "ymax": 34.004929545279,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/joshua-ryan-mountain.webp",
+      "miniTextureURL": "/aerial/joshua-ryan-mountain-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "004c08a3b0861d17b91fb22282c21cee9581dc263e79a60580fe2de4fdca3960",
+        "bytes": 606066,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 75620,
+          "sha256": "64e3a7aa9a70a1f46b45cf3d9b2bed0fb50f86e8d9479d3e1b87b3a337fb2f68"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          32.101,
+          28.499,
+          27.255
+        ]
+      }
+    },
+    "joshua-skull-rock": {
+      "id": "joshua-skull-rock",
+      "boundsLonLat": [
+        -116.070226670605,
+        33.990662709137,
+        -116.057927829395,
+        33.999329990863
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 1133.833,
+      "groundHeightMeters": 963.758,
+      "approxGroundSampleDistanceMeters": {
+        "x": 0.7382,
+        "y": 0.7379
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-116.070226670605%2C33.990662709137%2C-116.057927829395%2C33.999329990863&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-116.070226670605%2C33.990662709137%2C-116.057927829395%2C33.999329990863&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B15651%2C15652%2C16825%2C16826%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            15651,
+            15652,
+            16825,
+            16826
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 15651,
+            "Name": "m_3311608_ne_11_060_20220415",
+            "Year": 2022,
+            "acquisition_date": 1649980800000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3226316"
+          },
+          {
+            "OBJECTID": 15652,
+            "Name": "m_3311608_nw_11_060_20220415",
+            "Year": 2022,
+            "acquisition_date": 1649980800000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3226317"
+          },
+          {
+            "OBJECTID": 16825,
+            "Name": "m_3411664_se_11_060_20220428",
+            "Year": 2022,
+            "acquisition_date": 1651104000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3227487"
+          },
+          {
+            "OBJECTID": 16826,
+            "Name": "m_3411664_sw_11_060_20220428",
+            "Year": 2022,
+            "acquisition_date": 1651104000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3227488"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:14.820510+00:00",
+        "rawImageSHA256": "4f6c5a6823d6e444442d232bf7baf489563f5d24dfa169501c54850d01ecdf64"
+      },
+      "serverExtent": {
+        "xmin": -116.070226670605,
+        "ymin": 33.990662709137,
+        "xmax": -116.057927829395,
+        "ymax": 33.999329990863,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/joshua-skull-rock.webp",
+      "miniTextureURL": "/aerial/joshua-skull-rock-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "696ee89647a20c213a1d37f0ac6a728156161d34ace8e34cad88ddf3ed6780b5",
+        "bytes": 645122,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 126310,
+          "sha256": "9c3364ba263e6c7eb3548d84412ae54e96662e5ebe58acc73e876bbebdd18a5c"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          42.37,
+          38.224,
+          36.333
+        ]
+      }
+    },
+    "joshua": {
+      "id": "joshua",
+      "boundsLonLat": [
+        -116.149966208543,
+        34.024392149251,
+        -116.139876854037,
+        34.031499595231
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 929.779,
+      "groundHeightMeters": 790.312,
+      "approxGroundSampleDistanceMeters": {
+        "x": 0.6053,
+        "y": 0.6051
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-116.149966208543%2C34.024392149251%2C-116.139876854037%2C34.031499595231&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-116.149966208543%2C34.024392149251%2C-116.139876854037%2C34.031499595231&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B16821%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            16821
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 16821,
+            "Name": "m_3411663_se_11_060_20220428",
+            "Year": 2022,
+            "acquisition_date": 1651104000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3227483"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:17.246328+00:00",
+        "rawImageSHA256": "90bb645e973e27bbe1f5fb3d9c1b5af4d72acd8a7adde5c53fdbb903941217fb"
+      },
+      "serverExtent": {
+        "xmin": -116.149966208543,
+        "ymin": 34.024392149251,
+        "xmax": -116.139876854037,
+        "ymax": 34.031499595231,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/joshua.webp",
+      "miniTextureURL": "/aerial/joshua-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "9e69b0cf4eea2207e61898d487a2b04965c32fc23542eb260f55545ddc22f920",
+        "bytes": 467576,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 101610,
+          "sha256": "45ef7bcb4dba31417772ee3cd7b8269b26c01095a425c1a24371aa4d53be489a"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          31.627,
+          29.899,
+          31.638
+        ]
+      }
+    },
+    "yosemite-mirror-lake": {
+      "id": "yosemite-mirror-lake",
+      "boundsLonLat": [
+        -119.563437016909,
+        37.738105739594,
+        -119.546496083091,
+        37.749492460406
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 1489.583,
+      "groundHeightMeters": 1266.146,
+      "approxGroundSampleDistanceMeters": {
+        "x": 0.9698,
+        "y": 0.9695
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-119.563437016909%2C37.738105739594%2C-119.546496083091%2C37.749492460406&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-119.563437016909%2C37.738105739594%2C-119.546496083091%2C37.749492460406&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B20881%2C20882%2C20911%2C20912%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            20881,
+            20882,
+            20911,
+            20912
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 20881,
+            "Name": "m_3711912_se_11_060_20220820",
+            "Year": 2022,
+            "acquisition_date": 1660953600000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235259"
+          },
+          {
+            "OBJECTID": 20882,
+            "Name": "m_3711912_sw_11_060_20220812",
+            "Year": 2022,
+            "acquisition_date": 1660262400000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235260"
+          },
+          {
+            "OBJECTID": 20911,
+            "Name": "m_3711920_ne_11_060_20220820",
+            "Year": 2022,
+            "acquisition_date": 1660953600000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235289"
+          },
+          {
+            "OBJECTID": 20912,
+            "Name": "m_3711920_nw_11_060_20220806",
+            "Year": 2022,
+            "acquisition_date": 1659744000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235290"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:28.216469+00:00",
+        "rawImageSHA256": "257f6f92058a2f5cd7d8ff2954fd6bb82e5d1228b8191da8bcc7331ac61ac55e"
+      },
+      "serverExtent": {
+        "xmin": -119.563437016909,
+        "ymin": 37.738105739594,
+        "xmax": -119.546496083091,
+        "ymax": 37.749492460406,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/yosemite-mirror-lake.webp",
+      "miniTextureURL": "/aerial/yosemite-mirror-lake-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "33af5856ab9c43357cccdb07190e9bbaf6c1cd586486ef098086e85f07781016",
+        "bytes": 263784,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 49048,
+          "sha256": "23a0e23e2515060b6b996d218b4ba9d02f0acb262f16a7441fd9adf6da997e36"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          39.504,
+          28.334,
+          24.051
+        ]
+      }
+    },
+    "yosemite-vernal-fall": {
+      "id": "yosemite-vernal-fall",
+      "boundsLonLat": [
+        -119.560510405372,
+        37.722586806306,
+        -119.540690694628,
+        37.735911093694
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 1743.051,
+      "groundHeightMeters": 1481.593,
+      "approxGroundSampleDistanceMeters": {
+        "x": 1.1348,
+        "y": 1.1345
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-119.560510405372%2C37.722586806306%2C-119.540690694628%2C37.735911093694&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-119.560510405372%2C37.722586806306%2C-119.540690694628%2C37.735911093694&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B20911%2C20912%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            20911,
+            20912
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 20911,
+            "Name": "m_3711920_ne_11_060_20220820",
+            "Year": 2022,
+            "acquisition_date": 1660953600000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235289"
+          },
+          {
+            "OBJECTID": 20912,
+            "Name": "m_3711920_nw_11_060_20220806",
+            "Year": 2022,
+            "acquisition_date": 1659744000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235290"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:37.339606+00:00",
+        "rawImageSHA256": "2938445998e75cccc6db88cce14e7fc6c825f9e75eaf64cc415d31cd8eddc73c"
+      },
+      "serverExtent": {
+        "xmin": -119.560510405372,
+        "ymin": 37.722586806306,
+        "xmax": -119.540690694628,
+        "ymax": 37.735911093694,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/yosemite-vernal-fall.webp",
+      "miniTextureURL": "/aerial/yosemite-vernal-fall-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "ac0eac4feeac3c44eda6050c49b0811db4c6536848ad1d1a48f19ad3b18096ad",
+        "bytes": 360144,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 66908,
+          "sha256": "1979021aad7fe0a1e220829f4b376ada5b112d274677f4d93a57ca41ca95fa86"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          41.929,
+          29.685,
+          25.518
+        ]
+      }
+    },
+    "yosemite-vernal-footbridge": {
+      "id": "yosemite-vernal-footbridge",
+      "boundsLonLat": [
+        -119.561717992366,
+        37.724917211168,
+        -119.548396507634,
+        37.733872888832
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 1171.56,
+      "groundHeightMeters": 995.826,
+      "approxGroundSampleDistanceMeters": {
+        "x": 0.7627,
+        "y": 0.7625
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-119.561717992366%2C37.724917211168%2C-119.548396507634%2C37.733872888832&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-119.561717992366%2C37.724917211168%2C-119.548396507634%2C37.733872888832&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B20911%2C20912%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            20911,
+            20912
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 20911,
+            "Name": "m_3711920_ne_11_060_20220820",
+            "Year": 2022,
+            "acquisition_date": 1660953600000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235289"
+          },
+          {
+            "OBJECTID": 20912,
+            "Name": "m_3711920_nw_11_060_20220806",
+            "Year": 2022,
+            "acquisition_date": 1659744000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235290"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:40.811945+00:00",
+        "rawImageSHA256": "f483e71ca177b98c4a7857d7bc666e5d6e4799ff9694770e0312f782aa8183e6"
+      },
+      "serverExtent": {
+        "xmin": -119.561717992366,
+        "ymin": 37.724917211168,
+        "xmax": -119.548396507634,
+        "ymax": 37.733872888832,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/yosemite-vernal-footbridge.webp",
+      "miniTextureURL": "/aerial/yosemite-vernal-footbridge-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "a998a757dbbb78178ff1be144bc194053b2858b447658e126bb5fdfe71fcc437",
+        "bytes": 248460,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 51792,
+          "sha256": "614535632e8eb159ccbc8b90948ffe7f5e7fea036ddb607c7883dbd674f51640"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": true,
+        "coverageFraction": 1,
+        "channelStandardDeviation": [
+          35.084,
+          23.976,
+          20.074
+        ]
+      }
+    },
+    "yosemite": {
+      "id": "yosemite",
+      "boundsLonLat": [
+        -119.598967620076,
+        37.745369181029,
+        -119.590234102356,
+        37.751238991743
+      ],
+      "crs": "EPSG:4326",
+      "width": 1536,
+      "height": 1306,
+      "requestedLongestSide": 2048,
+      "groundWidthMeters": 767.874,
+      "groundHeightMeters": 652.693,
+      "approxGroundSampleDistanceMeters": {
+        "x": 0.4999,
+        "y": 0.4998
+      },
+      "rowOrder": "north-to-south",
+      "source": {
+        "name": "USDA NAIP via USGS The National Map",
+        "serviceURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "catalogQueryURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/query?f=json&where=Category%3D1&geometry=-119.598967620076%2C37.745369181029%2C-119.590234102356%2C37.751238991743&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=OBJECTID%2CName%2CYear%2Cacquisition_date%2Cresolution_value%2Cresolution_units%2Cagency%2Cvendor%2Cdownload_url",
+        "exportRequestURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?f=json&bbox=-119.598967620076%2C37.745369181029%2C-119.590234102356%2C37.751238991743&bboxSR=4326&imageSR=4326&size=2048%2C1741&adjustAspectRatio=false&returnSquarePixels=false&format=png32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22NaturalColor%22%7D&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B20882%2C20912%5D%2C%22mosaicOperation%22%3A%22MT_FIRST%22%7D",
+        "mosaicRule": {
+          "mosaicMethod": "esriMosaicLockRaster",
+          "lockRasterIds": [
+            20882,
+            20912
+          ],
+          "mosaicOperation": "MT_FIRST"
+        },
+        "sourceYear": 2022,
+        "rasters": [
+          {
+            "OBJECTID": 20882,
+            "Name": "m_3711912_sw_11_060_20220812",
+            "Year": 2022,
+            "acquisition_date": 1660262400000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235260"
+          },
+          {
+            "OBJECTID": 20912,
+            "Name": "m_3711920_nw_11_060_20220806",
+            "Year": 2022,
+            "acquisition_date": 1659744000000,
+            "resolution_value": 0.6,
+            "resolution_units": "METER",
+            "agency": "USDA",
+            "vendor": "USDA-FSA-APFO",
+            "download_url": "https://earthexplorer.usgs.gov/download/options/naip/3235290"
+          }
+        ],
+        "retrievedAt": "2026-12-02T04:59:45.535409+00:00",
+        "rawImageSHA256": "947485766931eb63d6a4eec5dc93c3e45544ec7138f3e7ba4269da647a8fa93e"
+      },
+      "serverExtent": {
+        "xmin": -119.598967620076,
+        "ymin": 37.745369181029,
+        "xmax": -119.590234102356,
+        "ymax": 37.751238991743,
+        "spatialReference": {
+          "wkid": 4326,
+          "latestWkid": 4326
+        }
+      },
+      "registration": {
+        "boundsOrder": "west,south,east,north",
+        "imageColumnDirection": "west-to-east",
+        "imageRowDirection": "north-to-south",
+        "uvOrigin": "southwest",
+        "u": "(longitude-west)/(east-west)",
+        "v": "(latitude-south)/(north-south)",
+        "pixelCenterLongitude": "west+(column+0.5)*(east-west)/width",
+        "pixelCenterLatitude": "north-(row+0.5)*(north-south)/height",
+        "adjustAspectRatio": false,
+        "resampledOrCroppedAfterExport": true,
+        "uniformlyDownsampledAfterExport": true,
+        "croppedAfterExport": false,
+        "postExportProcessing": "Uniform full-extent downsampling only; no crop, rotation, geographic shift, or reprojection."
+      },
+      "license": {
+        "status": "Public domain, United States",
+        "attribution": "USDA NAIP / USGS The National Map",
+        "verificationURL": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+        "description": "The official service describes its NAIP orthoimagery as public domain. NAIP aerial photographs are not live imagery."
+      },
+      "sourceExport": {
+        "width": 2048,
+        "height": 1741
+      },
+      "textureURL": "/aerial/yosemite.webp",
+      "miniTextureURL": "/aerial/yosemite-mini.webp",
+      "encoding": {
+        "format": "WebP",
+        "longestSide": 1536,
+        "quality": 84,
+        "sha256": "341c35fa46655f5a6f1d66f004e03b1cd316f9e66aecf63a71ee9e7fd2b289aa",
+        "bytes": 361936,
+        "mini": {
+          "width": 640,
+          "height": 544,
+          "longestSide": 640,
+          "quality": 80,
+          "bytes": 94626,
+          "sha256": "9f672a8e878f1b90d9344c9db135908d36f0e1fdaa5437ed036ae87d6f20a9bc"
+        }
+      },
+      "imageValidation": {
+        "nonBlank": true,
+        "opaque": false,
+        "coverageFraction": 0.999988,
+        "channelStandardDeviation": [
+          50.51,
+          36.764,
+          34.176
+        ]
+      }
+    }
+  }
+}

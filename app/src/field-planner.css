@@ -1,0 +1,84 @@
+@media screen {
+  .planner-preferences, .walking-effort { --choice-line: var(--field-edge); --choice-ink: var(--ink); --choice-accent: var(--accent); }
+  .app-shell[data-active-trail="joshua"] :is(.planner-preferences,.walking-effort) { --choice-accent: var(--accent); }
+  .app-shell .planner-preferences fieldset.planning-question { border: 0; margin: 1.2rem 0 0; padding: 0; min-width: 0; }
+  .app-shell .planner-preferences fieldset:first-child { margin-top: .8rem; }
+  .app-shell .planner-preferences legend { margin: 0 0 .5rem; padding: 0; }
+  .app-shell .planner-preferences :is(.choice-row.duration,.planner-style-row) {
+    display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .4rem;
+  }
+  .app-shell .planner-preferences :is(.planner-style-row button,.choice-row.duration .choice,.theme-choices button) {
+    position: relative; height: auto; min-width: 0; max-width: 100%; margin: 0; cursor: pointer;
+    border: 1px solid var(--choice-line); border-radius: .54rem; color: var(--choice-ink);
+    background:white; box-shadow:none;
+    font: 500 .91rem/1.26 var(--interface-type, sans-serif); letter-spacing: -.01em;
+  }
+  .app-shell .planner-preferences :is(.planner-style-row button,.choice-row.duration .choice) {
+    display: flex; flex-direction: column; gap: .19rem; justify-content: center; align-items: center;
+    min-height: 4.1rem; padding: .33rem .2rem; text-align: center; text-wrap: balance;
+  }
+  .app-shell .planner-preferences .planner-stamp, .app-shell .walking-effort .planner-stamp {
+    display: block; flex: none; width: 2.15rem; height: 1.94rem;
+  }
+  .app-shell .planner-preferences .theme-choices {
+    display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem;
+  }
+  .app-shell .planner-preferences .theme-choices button {
+    display: grid; grid-template-columns: 2rem minmax(0,1fr); align-content: center; align-items: center;
+    gap: .35rem; min-height: 3.16rem; padding: .44rem .52rem .44rem .35rem; text-align: left;
+  }
+  .app-shell .planner-preferences .theme-choices > button[aria-pressed] > svg.planner-stamp:first-child { display: block; width: 2rem; height: 1.85rem; }
+  .app-shell .planner-preferences .theme-choices button .radio-circle { display: none; }
+  .app-shell .planner-preferences .theme-choices button>.lucide-check {
+    display: block; position: absolute; top: .16rem; right: .16rem;
+    height: .72rem; width: .72rem; stroke-width: 2.3; color: var(--choice-accent);
+  }
+  .app-shell .planner-preferences :is(.choice-row.duration,.theme-choices,.planner-style-row) button:not(:disabled):hover {
+    border-color: var(--choice-accent); background:var(--accent-pale);
+  }
+  .app-shell .planner-preferences :is(.choice-row.duration,.theme-choices,.planner-style-row) button[aria-pressed="true"],
+  .app-shell .walking-effort .effort-option:has(input:checked) {
+    border-color: var(--choice-accent); background:var(--accent-pale);
+    box-shadow: inset 0 0 0 .55px var(--choice-accent);
+  }
+  .app-shell .planner-preferences :is(.choice-row.duration,.theme-choices,.planner-style-row) button:focus-visible {
+    outline: 2px solid var(--choice-accent); outline-offset: 2px;
+  }
+  .app-shell .planner-preferences .theme-choices button:disabled { opacity: .62; cursor: default; }
+  .app-shell .planner-style-choices .planning-question { margin-top: 1.15rem; }
+  .planner-style-hint { margin: .4rem 0 0; font-size: .875rem; line-height: 1.4; color:var(--muted); }
+  .app-shell .walking-effort .effort-option {
+    display: grid; grid-template-columns: 2rem minmax(0,1fr) auto; align-items: center; gap: .5rem;
+    color: var(--choice-ink); border-radius: .5rem; min-height: 3rem; padding: .44rem .65rem .44rem .45rem;
+  }
+  .effort-option input { grid-row: 1; grid-column: 3; }
+  .effort-option .planner-stamp { grid-row: 1; grid-column: 1; }
+  .effort-option .effort-copy { grid-row: 1; grid-column: 2; }
+  .app-shell .effort-option .effort-option-heading strong { font-weight: 530; }
+  .terrain-trailhead {
+    display: inline-flex; align-items: center; pointer-events: none; user-select: none;
+    gap: .18rem; width: max-content; padding: .14rem .28rem; border: 1px solid var(--map-casing); border-radius: .22rem;
+    font: 500 .75rem/1.2 "DM Sans",sans-serif; color: var(--map-casing); background: var(--map-start); box-shadow: 0 1px 4px #15211866;
+  }
+  .terrain-raster-trailhead { position: absolute; transform: translate(-50%,-50%); }
+  .terrain-trail-key { margin-top: .7rem; padding: .7rem .75rem; background: #f0f3f7; border-radius: .4rem; }
+  .terrain-trail-key > :is(span,small) { display: block; }
+  .terrain-trail-key span { font-size: .93rem; color: var(--map-finish); font-weight: 530; }
+  .terrain-trail-key > span { display: flex; align-items: center; gap: .55rem; }
+  .terrain-trail-key > span::before, .terrain-line-sample {
+    content: ""; display: inline-block; flex: 0 0 1.55rem; height: .2rem;
+    border-radius: 1rem; background: var(--map-route);
+    box-shadow: 0 0 0 1px var(--map-casing);
+  }
+  .terrain-line-sample { margin-left: auto; }
+  .terrain-trail-key small,.terrain-trail-key p { color: #506169; font-size: .81rem; line-height: 1.45; }
+  .terrain-trail-key p { margin: .4rem 0 0; }
+  .terrain-trail-key a { color: var(--map-route); text-underline-offset: 2px; }
+}
+
+@media screen and (max-width: 359px) {
+  .app-shell .planner-preferences .theme-choices button {
+    grid-template-columns: minmax(0,1fr); justify-items: center; gap: .16rem;
+    padding: .35rem .25rem; min-height: 4.2rem; text-align: center;
+  }
+}

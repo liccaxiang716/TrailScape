@@ -1,0 +1,429 @@
+{
+  "route": {
+    "id": "lower-yosemite-fall-loop",
+    "name": "Lower Yosemite Fall Trail",
+    "sourceURL": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0",
+    "sourceFeatureIds": [
+      21867,
+      17895,
+      21702,
+      15750,
+      22649,
+      15403,
+      16590,
+      21456,
+      19297,
+      22651,
+      17453,
+      14897,
+      19583,
+      17612,
+      22616,
+      18423,
+      22143,
+      17222,
+      16526,
+      19406
+    ],
+    "clockwise": true,
+    "lengthMeters": 1558.151,
+    "officialDistanceMiles": 1,
+    "officialDurationMinutes": 30,
+    "officialElevationGainMeters": 15,
+    "officialDifficulty": "Easy",
+    "officialRouteURL": "https://www.nps.gov/yose/planyourvisit/lowerfalltrail.htm",
+    "dataRetrieved": "2026-11-09",
+    "geometryMethod": "Exact connected NPS source vertices; segments reversed as needed and duplicate junction vertices omitted. No invented connecting lines.",
+    "accuracy": "Source XY accuracy is Unknown. NPS selected segment edit dates: 2025-12-17. Not live trail conditions.",
+    "surfaceMeters": {
+      "Wood": 153.738,
+      "Asphalt": 1404.414
+    }
+  },
+  "routeVertexCount": 505,
+  "startCoordinate": [
+    -119.5956561511536,
+    37.746036728130115
+  ],
+  "closed": true,
+  "clockwiseSignedArea": -1.2870045793533791e-05,
+  "segments": [
+    {
+      "id": 21867,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 0,
+      "endIndex": 21,
+      "startMeters": 0.0,
+      "endMeters": 64.734,
+      "lengthMeters": 64.734
+    },
+    {
+      "id": 17895,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 21,
+      "endIndex": 32,
+      "startMeters": 64.734,
+      "endMeters": 202.77,
+      "lengthMeters": 138.036
+    },
+    {
+      "id": 21702,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 32,
+      "endIndex": 48,
+      "startMeters": 202.77,
+      "endMeters": 272.454,
+      "lengthMeters": 69.685
+    },
+    {
+      "id": 15750,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 48,
+      "endIndex": 50,
+      "startMeters": 272.454,
+      "endMeters": 288.889,
+      "lengthMeters": 16.435
+    },
+    {
+      "id": 22649,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 50,
+      "endIndex": 87,
+      "startMeters": 288.889,
+      "endMeters": 493.455,
+      "lengthMeters": 204.566
+    },
+    {
+      "id": 15403,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 87,
+      "endIndex": 88,
+      "startMeters": 493.455,
+      "endMeters": 524.034,
+      "lengthMeters": 30.579
+    },
+    {
+      "id": 16590,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 88,
+      "endIndex": 220,
+      "startMeters": 524.034,
+      "endMeters": 844.232,
+      "lengthMeters": 320.198
+    },
+    {
+      "id": 21456,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 220,
+      "endIndex": 227,
+      "startMeters": 844.232,
+      "endMeters": 870.637,
+      "lengthMeters": 26.405
+    },
+    {
+      "id": 19297,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Wood",
+      "startIndex": 227,
+      "endIndex": 237,
+      "startMeters": 870.637,
+      "endMeters": 955.948,
+      "lengthMeters": 85.312
+    },
+    {
+      "id": 22651,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 237,
+      "endIndex": 277,
+      "startMeters": 955.948,
+      "endMeters": 1172.708,
+      "lengthMeters": 216.759
+    },
+    {
+      "id": 17453,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 277,
+      "endIndex": 283,
+      "startMeters": 1172.708,
+      "endMeters": 1183.194,
+      "lengthMeters": 10.487
+    },
+    {
+      "id": 14897,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Wood",
+      "startIndex": 283,
+      "endIndex": 286,
+      "startMeters": 1183.194,
+      "endMeters": 1202.165,
+      "lengthMeters": 18.971
+    },
+    {
+      "id": 19583,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 286,
+      "endIndex": 380,
+      "startMeters": 1202.165,
+      "endMeters": 1309.028,
+      "lengthMeters": 106.863
+    },
+    {
+      "id": 17612,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 380,
+      "endIndex": 426,
+      "startMeters": 1309.028,
+      "endMeters": 1396.57,
+      "lengthMeters": 87.542
+    },
+    {
+      "id": 22616,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 426,
+      "endIndex": 441,
+      "startMeters": 1396.57,
+      "endMeters": 1409.877,
+      "lengthMeters": 13.307
+    },
+    {
+      "id": 18423,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 441,
+      "endIndex": 443,
+      "startMeters": 1409.877,
+      "endMeters": 1414.724,
+      "lengthMeters": 4.847
+    },
+    {
+      "id": 22143,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Wood",
+      "startIndex": 443,
+      "endIndex": 444,
+      "startMeters": 1414.724,
+      "endMeters": 1444.844,
+      "lengthMeters": 30.12
+    },
+    {
+      "id": 17222,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 444,
+      "endIndex": 488,
+      "startMeters": 1444.844,
+      "endMeters": 1508.508,
+      "lengthMeters": 63.664
+    },
+    {
+      "id": 16526,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Wood",
+      "startIndex": 488,
+      "endIndex": 491,
+      "startMeters": 1508.508,
+      "endMeters": 1527.844,
+      "lengthMeters": 19.335
+    },
+    {
+      "id": 19406,
+      "name": "Lower Yosemite Fall Trail",
+      "surface": "Asphalt",
+      "startIndex": 491,
+      "endIndex": 504,
+      "startMeters": 1527.844,
+      "endMeters": 1558.151,
+      "lengthMeters": 30.307
+    }
+  ],
+  "discoveryStops": [
+    {
+      "id": "meadow",
+      "title": "Western Approach",
+      "routeIndex": 30,
+      "coordinate": [
+        -119.59636047840448,
+        37.74723017519127
+      ],
+      "distanceMeters": 160.69,
+      "progress": 0.103128,
+      "setting": "Paved western approach among the valley woodland."
+    },
+    {
+      "id": "river",
+      "title": "Lower Fall Footbridge",
+      "routeIndex": 88,
+      "coordinate": [
+        -119.5955490315926,
+        37.75004688151321
+      ],
+      "distanceMeters": 524.03,
+      "progress": 0.336318,
+      "setting": "The footbridge beside the base of Lower Yosemite Fall; a short mapped creek crossing."
+    },
+    {
+      "id": "pine",
+      "title": "Valley Loop Junction",
+      "routeIndex": 220,
+      "coordinate": [
+        -119.59314917522299,
+        37.75024431070396
+      ],
+      "distanceMeters": 844.23,
+      "progress": 0.541817,
+      "setting": "Eastern junction with the actual Valley Loop Trail."
+    },
+    {
+      "id": "wildlife",
+      "title": "Eastern Woodland",
+      "routeIndex": 258,
+      "coordinate": [
+        -119.59270410592178,
+        37.74823699354798
+      ],
+      "distanceMeters": 1091.25,
+      "progress": 0.700352,
+      "setting": "The eastern return on the mapped Lower Yosemite Fall Trail."
+    },
+    {
+      "id": "granite",
+      "title": "Creekside Return",
+      "routeIndex": 432,
+      "coordinate": [
+        -119.59403311090593,
+        37.74619014426094
+      ],
+      "distanceMeters": 1401.94,
+      "progress": 0.899748,
+      "setting": "The southern loop return, including short wooden boardwalk sections."
+    }
+  ],
+  "fiveEqualPhases": [
+    {
+      "phase": 1,
+      "distanceRangeMeters": [
+        0.0,
+        311.63
+      ],
+      "surfaceMeters": {
+        "Asphalt": 311.63
+      },
+      "sourceFeatureIds": [
+        21867,
+        17895,
+        21702,
+        15750,
+        22649
+      ]
+    },
+    {
+      "phase": 2,
+      "distanceRangeMeters": [
+        311.63,
+        623.26
+      ],
+      "surfaceMeters": {
+        "Asphalt": 311.63
+      },
+      "sourceFeatureIds": [
+        22649,
+        15403,
+        16590
+      ]
+    },
+    {
+      "phase": 3,
+      "distanceRangeMeters": [
+        623.26,
+        934.89
+      ],
+      "surfaceMeters": {
+        "Asphalt": 247.38,
+        "Wood": 64.25
+      },
+      "sourceFeatureIds": [
+        16590,
+        21456,
+        19297
+      ]
+    },
+    {
+      "phase": 4,
+      "distanceRangeMeters": [
+        934.89,
+        1246.52
+      ],
+      "surfaceMeters": {
+        "Wood": 40.03,
+        "Asphalt": 271.6
+      },
+      "sourceFeatureIds": [
+        19297,
+        22651,
+        17453,
+        14897,
+        19583
+      ]
+    },
+    {
+      "phase": 5,
+      "distanceRangeMeters": [
+        1246.52,
+        1558.15
+      ],
+      "surfaceMeters": {
+        "Asphalt": 262.17,
+        "Wood": 49.46
+      },
+      "sourceFeatureIds": [
+        19583,
+        17612,
+        22616,
+        18423,
+        22143,
+        17222,
+        16526,
+        19406
+      ]
+    }
+  ],
+  "sourceAttribution": "National Park Service, National Geospatial Program, public Trails dataset. Maintained by NPS park units and regional GIS programs.",
+  "licenseNote": "Use is subject to the source NPS geospatial metadata and disclaimers. The service states it supports public digital maps, trip planning, recreation tools, research, and cartographic products. No accuracy or live-condition certification is made.",
+  "sourceMetadataURL": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0?f=pjson",
+  "routeGuideURL": "https://www.nps.gov/yose/planyourvisit/lowerfalltrail.htm",
+  "contextBounds": [
+    -119.606,
+    37.738,
+    -119.583,
+    37.755
+  ],
+  "contextFeatureCount": 240,
+  "notIncluded": "No DEM or observed elevation profile. No live GPS or trail conditions.",
+  "files": {
+    "route": "yosemite-route.geojson",
+    "context": "yosemite-context.geojson",
+    "gpx": "lower-yosemite-fall.gpx"
+  },
+  "finalReturnMeters": 156.211,
+  "finish": {
+    "routeIndex": 504,
+    "coordinate": [
+      -119.5956561511536,
+      37.746036728130115
+    ],
+    "progress": 1
+  }
+}

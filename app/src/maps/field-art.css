@@ -1,0 +1,17 @@
+.geo-map .field-map-place-icon{border:0;background:none;pointer-events:none}
+.geo-map .field-map-place{display:flex;align-items:center;gap:5px;position:relative;width:max-content;color:#43595b;pointer-events:none}
+.geo-map .field-map-place-symbol{display:grid;place-items:center;width:25px;height:25px;flex:0 0 25px;border:1px solid #fafbf6;border-radius:5px;background:#fafbf6f0;box-shadow:0 1px 4px #30415320;color:#536461}
+.geo-map .field-map-place-symbol svg{width:20px;height:20px}
+.geo-map .field-map-identity{display:block;width:48px;height:48px;flex:0 0 48px;filter:drop-shadow(0 1px 1px #fafbf6)}
+.geo-map .field-map-identity svg{width:48px;height:48px}
+.geo-map .field-map-place--waterfall .field-map-place-symbol{background:#e3efedef;color:#427d7c}
+.geo-map .field-map-place--peak .field-map-place-symbol{color:#606e74;background:#eeefeaed}
+.geo-map .field-map-place-label{font-family:"DM Sans",sans-serif;font-size:12px;line-height:1.2;font-weight:550;max-width:145px;color:#344747;text-shadow:-2px -2px 0 #fafbf6,2px -2px 0 #fafbf6,-2px 2px 0 #fafbf6,2px 2px 0 #fafbf6,0 0 4px #fafbf6}
+.geo-map[data-landscape=joshua] .field-map-place-label{color:#434e50}
+.field-map-land-art{overflow:visible}
+@media(max-width:680px){.geo-map .field-map-place-symbol{width:23px;height:23px;flex-basis:23px}.geo-map .field-map-place-symbol svg{width:18px;height:18px}.geo-map .field-map-place-label{font-size:12px;max-width:115px}}
+.walk-north,.walk-place-label {background:#fffdf0;color:#253b38;border:1px solid #9caa98;border-radius:4px;box-shadow:0 1px 3px #263b3626;font:550 12px/1.3 "DM Sans",sans-serif;pointer-events:none}
+.walk-north {display:block;padding:3px 6px}
+.walk-place-label {display:block;position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:4px;padding:3px 7px;white-space:nowrap}
+.map-bottomline a {color:#263d38;background:#fffcf0e8;font:600 12px/1.4 "DM Sans",sans-serif;padding:4px 6px;border-radius:4px}
+.geo-map .geo-moment-number {position:absolute;left:-5px;top:-5px;display:grid;place-items:center;min-width:19px;height:19px;border:1.5px solid #fafbf6;border-radius:50%;color:#fafbf6;background:var(--map-discovery);font:600 12px/1 "DM Sans",sans-serif;box-shadow:0 1px 3px #253c382a}

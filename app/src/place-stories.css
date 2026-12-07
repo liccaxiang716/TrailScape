@@ -1,0 +1,125 @@
+/* The colors follow the illustrated pocket guide. Keep the map quietly visible behind the card. */
+@media screen {
+  .place-emblem {
+    --tint: #e1e7d9; --ink: #42614a;
+    display: inline-grid; flex: 0 0 auto; place-items: center;
+    width: 2.65rem; height: 2.65rem; border-radius: 50%;
+    color: var(--ink); background: var(--tint); border: 1px solid #53574033;
+  }
+  .place-emblem[data-place="water"] { --tint: #deebe9; --ink: #3d696c; }
+  .place-emblem[data-place="rock"] { --tint: #e7e9ef; --ink: #475268; }
+  .place-emblem[data-place="place"] { --tint: #eee8ee; --ink: var(--map-discovery); }
+  .place-emblem svg[viewBox="0 0 64 48"] { width: 90%; height: auto; }
+  .app-shell .overview-places button { gap: .75rem; }
+  .overview-places button small, .chapter-copy > small, .postcard-prompt > span {
+    display: block; font-size: .78rem; line-height: 1.3; font-weight: 500;
+    letter-spacing: .025em; color: #53636a;
+  }
+  .overview-places button small { margin-bottom: .12rem; }
+  .place-sequence li { position: relative; }
+  .place-sequence li + li { border-top: 0; }
+  .place-sequence li:not(:last-child)::before {
+    content: ""; position: absolute; left: 1.31rem; top: 2.7rem; bottom: -.65rem;
+    border-left: 1px solid #bdc0af; pointer-events: none;
+  }
+  .app-shell .place-sequence li button {
+    display: flex; width: 100%; align-items: flex-start; gap: .75rem;
+    padding: .68rem 0; text-align: left; border-radius: .4rem;
+  }
+  .place-sequence .place-emblem { z-index: 1; }
+  .chapter-copy { min-width: 0; display: block; }
+  .app-shell .chapter-copy > strong { display: block; margin: .15rem 0 .23rem; font-weight: 525; font-size: 1rem; color: #203b32; }
+  .chapter-copy > span { display: block; font-size: 1rem; line-height: 1.45; font-weight: 400; color: #455149; }
+  .chapter-copy > .chapter-interests {
+    display: flex; flex-wrap: wrap; gap: .2rem .65rem; margin-top: .3rem;
+    color: #385246; font-size: .8125rem; line-height: 1.35;
+  }
+  .chapter-interests > span { display: inline-flex; align-items: center; gap: .2rem; }
+  .chapter-interests .planner-stamp { width: 1.5rem; height: 1.35rem; flex: none; }
+  .chapter-interests .species-portrait { width: 1.8rem; height: 1.55rem; flex: none; }
+  .app-shell .explore-page .landscape-stage .place-postcard {
+    padding: 0; overflow: auto; overscroll-behavior: contain;
+    background: #fff; border: 1px solid #aabbbb; border-radius: .8rem;
+    animation: none;
+  }
+  .place-postcard:focus-visible { outline: 2px solid var(--map-route); outline-offset: 2px; }
+  .place-portrait { display: block; position: relative; margin: 0; color: #fdfcf7; }
+  .place-portrait :is(img,svg) { display: block; width: 100%; }
+  .place-portrait img { height: clamp(7.5rem,16vh,10.5rem); object-fit: cover; object-position: center; }
+  .place-portrait[data-view="aerial"] svg { aspect-ratio: 400/180; max-height: 10rem; background: #30382e; }
+  .place-portrait figcaption {
+    display: flex; align-items: flex-end; justify-content: space-between; gap: .7rem;
+    position: absolute; bottom: 0; left: 0; right: 0; padding: 1.4rem .7rem .36rem;
+    background: linear-gradient(transparent,#0b1818d9); color: #fffdf8;
+    font: 400 .75rem/1.3 var(--interface-type, sans-serif); pointer-events: none;
+  }
+  .place-portrait figcaption a { flex-shrink: 0; max-width: 56%; text-align: right; color: inherit; pointer-events: auto; text-decoration: underline; text-underline-offset: 2px; }
+  .photo-credit { display: grid; gap: .15rem; flex: 0 1 auto; max-width: 55%; text-align: right; }
+  .place-portrait figcaption .photo-credit a { max-width: none; }
+  .postcard-body { padding: .95rem 1.05rem .6rem; }
+  .app-shell .place-postcard button.card-close {
+    z-index: 1; inset: .5rem .5rem auto auto; width: 2.35rem; height: 2.35rem;
+    display: grid; place-items: center; color: #203029; background: #fffdf4f5;
+    border: 1px solid #52605460; border-radius: 50%;
+  }
+  .postcard-kind { color: #68533d; font-size: .78rem; line-height: 1.4; letter-spacing: .025em; }
+  .app-shell .landscape-stage .place-postcard h3 { margin: .18rem 0 .26rem; font: 500 clamp(1.25rem,1.1rem + .6vw,1.65rem)/1.15 var(--interface-type,sans-serif); color: #213b31; }
+  .app-shell .place-postcard .moment-distance { font-size: .8125rem; font-weight: 400; color: #536055; }
+  .postcard-preview,.postcard-prompt p { font-size: 1rem; line-height: 1.42; font-weight: 400; color: #34443b; }
+  .postcard-preview { margin: .65rem 0; }
+  .postcard-prompt { margin: .65rem 0; padding-left: .65rem; border-left: 2px solid var(--map-discovery); }
+  .postcard-prompt p { margin: .12rem 0 0; }
+  .postcard-observations { margin: .75rem 0 .35rem; border-block: 1px solid #d4dfe0; padding: .55rem 0 .7rem; }
+  .postcard-observations .postcard-pause { margin: 0 0 .55rem; color: #53666a; font-size: .8125rem; }
+  .postcard-observations ul { display: grid; gap: .55rem; padding: 0; margin: 0; list-style: none; }
+  .postcard-observations li { display: grid; grid-template-columns: 2.1rem 1fr; gap: .6rem; align-items: start; }
+  .postcard-observations .planner-stamp { width: 2.1rem; height: 1.9rem; }
+  .postcard-observations li.has-species { grid-template-columns: clamp(3.5rem,5vw,4.5rem) minmax(0,1fr); gap: .7rem; }
+  .postcard-observations .species-portrait { display: block; width: 100%; height: auto; }
+  .stop-field-caption small { display: block; color: #40646a; font-size: .78rem; line-height: 1.4; }
+  .postcard-observations .stop-field-caption strong { font-size: 1.04rem; line-height: 1.22; font-weight: 600; }
+  .stop-field-caption a { color: #163a42; text-decoration: none; }
+  .stop-field-caption a:is(:hover,:focus-visible) { text-decoration: underline; }
+  .stop-field-caption a svg { display: inline; margin-left: .28rem; vertical-align: baseline; color: #5f767a; }
+  .postcard-observations strong { display: block; font-size: .875rem; font-weight: 550; color: #29463b; }
+  .postcard-observations li p { margin: .13rem 0 0; color: #34443b; font-size: .9375rem; line-height: 1.42; }
+  .postcard-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .8rem; }
+  .app-shell .place-postcard .postcard-links button {
+    display: inline-flex; align-items: center; gap: .32rem; min-height: 2.5rem;
+    padding: 0; width: auto; margin: 0; background: none; border: 0; color: #344d41;
+    font: 500 .875rem/1.3 var(--interface-type,sans-serif);
+  }
+  .postcard-links button svg,.place-map-link svg { flex-shrink: 0; }
+  .place-map-link,.community-place-view summary {
+    display: inline-flex; align-items: center; gap: .4rem;
+    color: #3e544b; min-height: 2.2rem; font-size: .875rem;
+  }
+  .place-map-link { text-underline-offset: .15rem; }
+  .postcard-pager {
+    display: flex; align-items: center; justify-content: space-between; padding: 0 .55rem;
+    border-top: 1px solid #d7d9ce; color: #526053; font-size: .8125rem;
+  }
+  .postcard-pager button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; background: transparent; color: #334c3d; }
+  .postcard-pager button:disabled { opacity: .25; }
+  .postcard-pager button:enabled:hover,.postcard-links button:hover { text-decoration: underline; background: #edece1; }
+  .community-place-view { margin: .2rem 0 .55rem; }
+  .community-place-view summary { display: list-item; cursor: pointer; }
+  .community-place-view summary svg { vertical-align: -.15em; margin-inline: .18rem; }
+  :is(.community-place-view,.discovery-card) > .place-portrait { margin: .5rem 0 .75rem; overflow: hidden; border-radius: .42rem; }
+}
+@media screen and (min-width: 901px) {
+  .exploration-workspace:has(.terrain-lens) > .terrain-stage:not(.is-map-expanded),
+  .exploration-workspace:has(.terrain-lens) > .trail-panel {
+    height: clamp(40rem, 85vh, 49rem); min-height: 0;
+  }
+  .exploration-workspace:has(.terrain-lens) > .trail-panel { overflow-y: auto; }
+}
+@media screen and (max-width: 600px) {
+  .app-shell .explore-page .landscape-stage .place-postcard { max-width: none; }
+  .app-shell .landscape-stage .place-postcard:has(.postcard-observations .has-species) { max-height: 74%; }
+  .place-postcard:has(.postcard-observations .has-species) .place-portrait { max-height: 5.25rem; overflow: hidden; }
+  .place-postcard:has(.postcard-observations .has-species) .place-portrait > :is(img,svg) { height: 5.25rem; }
+  .place-postcard .place-portrait img { height: 6.75rem; }
+  .place-postcard .place-portrait[data-view="aerial"] svg { max-height: 7rem; }
+  .postcard-body { padding: .8rem .9rem .4rem; }
+}

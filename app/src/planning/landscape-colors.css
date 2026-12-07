@@ -1,0 +1,271 @@
+/* Regional colors follow the walk from the library into the field guide. */
+.app-shell {
+  --paper: #f8f5ee;
+  --ink: #263c45;
+  --muted: #4d5860;
+  --accent: #25566c;
+  --accent-pale: #e6eff2;
+  --accent-edge: #8eafb9;
+  --note: #6b4864;
+  --forest: #315c45;
+  background: var(--paper);
+  color: var(--ink);
+}
+.app-shell[data-active-trail="joshua"] {
+  --accent: var(--map-route);
+  --accent-pale: #edf0f6;
+  --accent-edge: #9daac0;
+}
+.app-shell .site-header,
+.app-shell .platform-workspace-bar {
+  background: #fffcf6;
+  border-color: #d5d2c9;
+}
+.app-shell .wordmark,
+.app-shell .site-header nav .nav-active,
+.app-shell .library h1 {
+  color: #203d4d;
+}
+.app-shell .wordmark-dot,
+.app-shell .library h1 em,
+.app-shell .heading-period {
+  color: #945034;
+}
+.app-shell .nav-active::after,
+.app-shell .tiny-rule {
+  background: #ac613f;
+}
+.app-shell .account-button,
+.app-shell .journey-mode-switch button[aria-pressed="true"] {
+  background: #2e4a5c;
+  color: white;
+}
+.app-shell .journey-mode-switch,
+.app-shell .nav-count {
+  background: #e9edf0;
+  color: #273f50;
+}
+.app-shell .intro-aside p,
+.app-shell .eyebrow,
+.app-shell .site-header nav button {
+  color: #465661;
+}
+.app-shell .intro-seal {
+  background: #f3e3c7;
+  border-color: #bc9862;
+  color: #745525;
+}
+.app-shell .section-toolbar {
+  border-color: #bcbbb1;
+}
+.app-shell .collection-filters button.active,
+.app-shell .collection-filters button[aria-pressed="true"] {
+  background: #2e4a5c;
+  color: white;
+}
+.app-shell .atlas-tile {
+  --tile-ink: #2f5664;
+  --tile-paper: #e4edf0;
+  --tile-edge: #9fbac3;
+}
+.app-shell .atlas-tile[data-trail="joshua"] {
+  --tile-ink: var(--map-route);
+  --tile-paper: #e4e8ee;
+  --tile-edge: #acb6c5;
+}
+.app-shell .atlas-tile[data-trail="zion"] {
+  --tile-ink: #854239;
+  --tile-paper: #f4e0d8;
+  --tile-edge: #cda292;
+}
+.app-shell .atlas-tile[data-trail="acadia"] {
+  --tile-ink: #2f6063;
+  --tile-paper: #e0eeeb;
+  --tile-edge: #a4c3bd;
+}
+.app-shell .atlas-tile[data-trail="rainier"] {
+  --tile-ink: #514c71;
+  --tile-paper: #eae6f0;
+  --tile-edge: #b9aecb;
+}
+.app-shell .atlas-tile[data-trail="minnewaska"] {
+  --tile-ink: #40634c;
+  --tile-paper: #e2ecdf;
+  --tile-edge: #a6bda5;
+}
+.app-shell .atlas-tile[data-trail="grand"] {
+  --tile-ink: #794a28;
+  --tile-paper: #f5e7cc;
+  --tile-edge: #cdb690;
+}
+.app-shell .atlas-grid .atlas-tile {
+  background: var(--tile-paper);
+  border-color: var(--tile-edge);
+  border-top: 3px solid var(--tile-ink);
+}
+.app-shell .atlas-grid .atlas-tile:hover,
+.app-shell .atlas-grid .atlas-tile:focus-visible {
+  border-color: var(--tile-ink);
+  box-shadow: 0 5px 18px #293c4917;
+}
+.app-shell .atlas-tile .tile-caption h3,
+.app-shell .atlas-tile .explore-tile,
+.app-shell .atlas-tile .available-dot,
+.app-shell .atlas-tile .specimen-no {
+  color: var(--tile-ink);
+}
+.app-shell .atlas-tile .available-dot::before {
+  background: var(--tile-ink);
+}
+.app-shell .tile-caption p,
+.app-shell .tile-caption .landscape-identity {
+  color: #48545a;
+}
+.app-shell .button-primary,
+.app-shell .active-trail-switcher button[aria-pressed="true"],
+.app-shell .choice-row .choice.active,
+.app-shell .theme-choices button.active,
+.app-shell .journey-steps button[aria-current="step"] > span {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.app-shell .button-primary:hover {
+  filter: brightness(0.9);
+}
+.app-shell .button-secondary,
+.app-shell .text-link,
+.app-shell .green,
+.app-shell .trail-panel h2 em,
+.app-shell .journey-steps button[aria-current="step"],
+.app-shell .explore-heading h1,
+.app-shell .trail-panel .walk-name,
+.app-shell .effort-trail-facts h3 {
+  color: var(--accent);
+}
+.app-shell .effort-trail-facts,
+.app-shell .personal-plan,
+.app-shell .personal-preview,
+.app-shell .effort-option:has(input:checked) {
+  color: var(--ink);
+  background: var(--accent-pale);
+  border-color: var(--accent-edge);
+}
+.app-shell .effort-option input {
+  accent-color: var(--accent);
+}
+.app-shell .trail-panel {
+  border-color: #cbc9bf;
+  background: #fffdf7;
+}
+.app-shell .route-stats {
+  background: #f1eee6;
+  border-color: #cec9bc;
+}
+.app-shell .route-stats strong,
+.app-shell .personal-plan h3,
+.app-shell .effort-option strong {
+  color: var(--ink);
+}
+.app-shell .community-intro,
+.app-shell .community-intro strong,
+.app-shell .community-panel h3 {
+  color: var(--note);
+}
+.app-shell .community-intro {
+  background: #f1e9ee;
+  border-color: #cbb5c5;
+}
+.app-shell .place-tabs button:first-child[aria-selected="true"] {
+  background: var(--note);
+  color: white;
+}
+.walk-match label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.walk-match select {
+  display: block;
+  margin: 0.45rem 0 0.85rem;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.45rem;
+  color: var(--ink);
+  background: #fffefa;
+  border: 1px solid var(--accent-edge);
+  border-radius: 6px;
+}
+.walk-match select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.walk-match-facts {
+  display: grid;
+  gap: 4px;
+}
+.walk-match .walk-match-facts span {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: var(--ink);
+}
+.walk-match-facts span svg:nth-child(2) {
+  margin-left: 8px;
+}
+.app-shell .moment-icon[data-place="water"],
+.app-shell .terrain-moment-pin[data-place="water"] {
+  background: #d9ebf0;
+  color: #275b6e;
+  border-color: #567f8d;
+}
+.app-shell .moment-icon[data-place="forest"],
+.app-shell .terrain-moment-pin[data-place="forest"] {
+  background: #e2ecd9;
+  color: #365b3e;
+  border-color: #6e8964;
+}
+.app-shell .moment-icon[data-place="rock"],
+.app-shell .terrain-moment-pin[data-place="rock"] {
+  background: #e6e9ef;
+  color: #49556a;
+  border-color: #8390a3;
+}
+.app-shell .moment-icon[data-place="place"],
+.app-shell .terrain-moment-pin[data-place="place"],
+.app-shell .terrain-moment-pin.is-note {
+  background: #eee3eb;
+  color: #6d4865;
+  border-color: #96728d;
+}
+.app-shell .terrain-moment-pin[aria-pressed="true"] {
+  outline: 3px solid #253b47;
+  outline-offset: 3px;
+}
+.app-shell .comparison-card[data-kind="yosemite"] .comparison-model {
+  background: #dfebee;
+}
+.app-shell .comparison-card[data-kind="joshua"] .comparison-model {
+  background: #e6e9ef;
+}
+.app-shell .map-caption {
+  max-width: min(65%, 34rem);
+  white-space: normal;
+  line-height: 1.3;
+}
+@media (max-width: 600px) {
+  .app-shell .map-caption {
+    max-width: 100%;
+  }
+}
+
+.photo-atlas { max-width: 1240px; margin: 0 auto; padding: clamp(16px, 3vw, 40px); }
+.photo-route-picker { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; color: var(--ink); margin-bottom: 1rem; }
+.photo-route-picker label { font-size: .9rem; font-weight: 650; }
+.photo-route-picker select { max-width: 100%; min-height: 44px; padding: .4rem .7rem; font: inherit; color: var(--ink); background: #fffdf7; border: 1px solid var(--accent-edge); border-radius: 6px; }
+.photo-route-picker select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }

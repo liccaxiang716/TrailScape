@@ -1,0 +1,80 @@
+/* This transport belongs to the practice walk on its map. */
+.geographic-stage:has(.practice-walk-controls) .geo-map { --map-summary-height: 133px; }
+.landscape-stage .practice-walk-controls {
+  position:absolute; inset:auto 12px 10px; z-index:10;
+  display:grid; gap:7px; padding:10px 14px; color:#203d3e;
+  border:1px solid #b8c9c9; border-radius:11px; background:#fff;
+  box-shadow:0 5px 20px #23432920;
+}
+.practice-walk-heading { display:flex; align-items:center; gap:9px; min-width:0; }
+.practice-walk-heading > svg { flex:none; color:var(--map-route); }
+.practice-walk-heading > div { display:grid; gap:1px; min-width:0; }
+.practice-walk-heading small { font:450 .78rem/1.15 var(--interface-type,sans-serif); color:#4b6366; }
+.practice-walk-heading strong { overflow-wrap:anywhere; font:560 1rem/1.25 var(--interface-type,sans-serif); }
+.practice-walk-mileage { margin-left:auto; white-space:nowrap; font:500 .85rem/1.3 var(--interface-type,sans-serif); font-variant-numeric:tabular-nums; }
+.practice-walk-track { height:3px; overflow:hidden; border-radius:4px; background:#e1e9e7; }
+.practice-walk-track span { display:block; height:100%; background:var(--map-route); }
+.practice-walk-buttons { display:flex; align-items:center; flex-wrap:wrap; gap:6px; }
+.practice-walk-buttons button {
+  min-height:35px; padding:5px 11px; display:inline-flex; align-items:center; gap:5px;
+  background:white; color:#294345; border:1px solid #b3c5c7; border-radius:6px;
+  font:500 .875rem/1.3 var(--interface-type,sans-serif);
+}
+.practice-walk-buttons .practice-walk-play { color:white; background:var(--map-route); border-color:transparent; }
+.practice-walk-buttons button:disabled { opacity:.65; }
+.practice-walk-controls :focus-visible { outline:2px solid var(--map-route); outline-offset:2px; }
+.landscape-stage:has(.floating-card,.moment-card) .practice-walk-controls { visibility:hidden; pointer-events:none; }
+.geo-current-icon .geo-walker-dot {
+  display:grid; place-items:center; inset:4px; width:auto; height:auto;
+  border:2px solid white; color:white; background:#245b56; box-shadow:0 1px 5px #15352e70;
+}
+.geo-walker-dot svg { display:block; width:21px; height:21px; }
+.geo-walker-dot .walking-leg { transform-box:view-box; transform-origin:11px 13px; }
+.geo-walker-dot.is-walking .walking-leg { animation:trailscape-step .68s ease-in-out infinite alternate; }
+.geo-walker-dot.is-walking .walking-leg:last-child { animation-direction:alternate-reverse; }
+@keyframes trailscape-step { from { transform:rotate(-13deg) } to { transform:rotate(13deg) } }
+@media (prefers-reduced-motion:reduce) { .geo-walker-dot.is-walking .walking-leg { animation:none; } }
+@media (max-width:900px) {
+  .explore-page.on-trail .exploration-workspace .landscape-stage:has(.practice-walk-controls) {
+    order:-2; min-height:0; height:clamp(345px,calc(100vh - 16px),660px);
+    height:clamp(345px,calc(100svh - 16px),660px); scroll-margin-top:6px;
+  }
+  .landscape-stage .practice-walk-controls { inset:auto 8px 8px; }
+}
+
+.practice-walk-buttons .practice-view-switch { margin-inline-start:auto; }
+.trail-step-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; }
+.trail-step-actions button { touch-action:none; -webkit-user-select:none; user-select:none; }
+.trail-level-hint { margin:0; color:#475d5a; font:450 .8125rem/1.45 var(--interface-type,sans-serif); }
+.trail-level-hint span { margin-inline-start:.4rem; }
+@media (pointer:coarse), (max-width:680px) { .trail-level-hint span { display:none; } }
+.landscape-stage .trail-face-forward {
+  position:relative; grid-area:1/1; justify-self:end; align-self:end; z-index:8;
+  margin:.55rem; min-height:2.5rem; padding:.4rem .65rem; display:inline-flex; align-items:center; gap:.35rem;
+  color:#fff; background:#253c39ed; border:1px solid #ffffff80; border-radius:.45rem;
+  font:500 .84rem/1.25 var(--interface-type,sans-serif);
+}
+.landscape-stage .trail-face-forward:focus-visible { outline:3px solid #c4d7ee; outline-offset:2px; }
+.landscape-stage[data-trail-level] .registered-terrain-view:focus { outline:none; }
+.route-primary-actions .practice-3d-entry { min-height:2.5rem; justify-content:center; }
+.practice-encounter { display:flex; align-items:center; gap:.4rem; min-height:2.7rem; }
+.landscape-stage[data-practice-terrain] {
+  display:grid; grid-template: minmax(0,1fr) auto / minmax(0,1fr);
+  isolation:isolate;
+}
+.registered-terrain-view { display:contents; }
+.landscape-stage[data-practice-terrain] .registered-terrain-view { display:block; position:relative; grid-area:1/1; overflow:hidden; min-height:0; }
+.landscape-stage[data-practice-terrain] .practice-walk-controls {
+  grid-row:2; position:relative; inset:auto; margin:6px 8px 8px; z-index:14;
+}
+.landscape-stage[data-practice-terrain] .practice-camera-toolbar { z-index:15; }
+.landscape-stage[data-practice-terrain] .terrain-credits { position:relative; inset:auto; grid-row:1; grid-column:1; align-self:end; justify-self:start; margin:.35rem; max-width:100%; z-index:9; }
+.landscape-stage[data-practice-terrain] .terrain-gesture {display:none;}
+.landscape-stage[data-practice-terrain] .map-controls { inset:auto .55rem 29% auto; z-index:10; }
+.landscape-stage[data-practice-terrain] .floating-card,
+.landscape-stage[data-practice-terrain] .moment-card { z-index:40; }
+@media(max-width:680px) {
+  .landscape-stage[data-practice-terrain] .practice-camera-toolbar { left:.5rem; right:.5rem; top:.5rem; }
+  .landscape-stage[data-practice-terrain] .practice-walk-buttons { gap:.3rem; }
+  .landscape-stage[data-practice-terrain] .practice-walk-buttons button { padding-inline:.48rem; }
+}

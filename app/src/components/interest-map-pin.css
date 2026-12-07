@@ -1,0 +1,75 @@
+/* The numbered dot sits on the mapped checkpoint. Artwork rises above the path. */
+.geo-map .geo-place-button.has-interest-pin > .interest-map-mark,
+.app-shell .has-interest-pin > .interest-map-mark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #263d35;
+}
+.interest-map-portraits {
+  position: absolute;
+  left: 0;
+  bottom: 7px;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid #445f63;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 2px 5px #122b3433;
+}
+.interest-map-portraits > span {display: grid; place-items: center;}
+.interest-map-portraits .species-portrait {display: block; width: 36px; height: 31px; max-width: none; border-radius: 6px;}
+.interest-map-portraits .planner-stamp {display: block; width: 26px; height: 24px; max-width: none;}
+.interest-map-number {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 3px;
+  box-sizing: border-box;
+  border: 1.5px solid var(--map-casing);
+  border-radius: 50%;
+  background: var(--map-discovery);
+  color: #fff;
+  font: 600 11px/1 "DM Sans", sans-serif;
+}
+.has-interest-pin:is(:hover,:focus-visible,[aria-pressed=true],.is-selected) .interest-map-portraits {
+  outline: 2px solid var(--map-discovery);
+  outline-offset: 1px;
+}
+.app-shell button.terrain-moment-pin.has-interest-pin {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  box-shadow: none;
+}
+.terrain-raster-pin.has-interest-pin::before {display: none;}
+.terrain-raster-pin.has-interest-pin .terrain-raster-label {bottom: auto; top: calc(50% + 10px);}
+.geo-map .geo-place-button.has-interest-pin:hover {transform: none;}
+.geo-map .has-interest-pin .geo-stop-check {top: auto; bottom: 4px; right: 1px;}
+.geo-map .geo-interest-key .planner-stamp {display: block; width: 23px; height: 22px;}
+.geo-map .geo-interest-key {display: grid; gap: 5px; border-top: 1px solid #cad3d4; padding-top: 8px;}
+.geo-map .geo-interest-key strong {font-size: 12px; color: #516052;}
+.geo-map .geo-interest-key span {display: flex; align-items: center; gap: 8px; font-size: 12px;}
+@media(max-width:680px) {
+  .interest-map-portraits .planner-stamp {width: 23px; height: 22px;}
+  .interest-map-portraits .species-portrait {width: 29px; height: 25px;}
+}

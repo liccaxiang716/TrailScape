@@ -1,0 +1,76 @@
+.platform-account,
+.platform-status {
+  color: #182f36;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.platform-account { max-width: 720px; margin: 0 auto; padding: 28px; background: #ffffff; }
+.platform-account h2 { margin: 4px 0 12px; font-family: Georgia, serif; font-size: clamp(28px, 4vw, 38px); line-height: 1.2; color: #182f36; }
+.platform-account h3 { margin: 0 0 10px; font-size: 20px; line-height: 1.35; color: #182f36; }
+.platform-account p { margin: 0 0 16px; color: #475b60; font-size: 16px; line-height: 1.65; }
+.platform-account__heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.platform-eyebrow { color: #52644b; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.platform-account .platform-caption { margin-top: 12px; font-size: 14px; }
+.platform-icon-button { width: 44px; height: 44px; min-width: 44px; border: 1px solid #b9c8c9; border-radius: 50%; background: #eff4f4; color: #182f36; font-size: 30px; line-height: 1; cursor: pointer; }
+.platform-button,
+a.platform-button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 10px; padding: 11px 18px; border: 1px solid #16555a; border-radius: 6px; color: #ffffff; background: #16555a; font: 600 15px/1.4 "DM Sans", sans-serif; text-decoration: none; cursor: pointer; text-align: center; }
+.platform-button:hover { background: #153521; color: #ffffff; }
+.platform-button--quiet { background: transparent; color: #16555a; }
+.platform-button--quiet:hover { background: #e6f1ef; color: #16555a; }
+.platform-button:disabled { cursor: default; opacity: .58; }
+.platform-link,
+a.platform-link { display: inline-flex; gap: 6px; align-items: center; min-height: 44px; padding: 4px 0; border: 0; background: transparent; color: #16555a; text-decoration: underline; text-underline-offset: 4px; font: 600 15px/1.5 "DM Sans", sans-serif; cursor: pointer; }
+.platform-link:disabled { opacity: .6; cursor: default; }
+.platform-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.platform-section { margin-top: 26px; padding-top: 24px; border-top: 1px solid #d3d8c6; }
+.platform-section__heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 12px; }
+.platform-section__heading h3 { margin: 0; }
+.platform-profile { display: grid; gap: 10px; margin-top: 22px; }
+.platform-profile label { font-size: 16px; font-weight: 700; }
+.platform-profile p { margin: 0; font-size: 15px; }
+.platform-profile input { width: 100%; min-height: 50px; padding: 12px 14px; border: 1px solid #8b9b7d; border-radius: 6px; background: #fff; color: #182f36; font: 16px/1.5 "DM Sans", sans-serif; }
+.platform-profile .platform-button { justify-self: start; margin-top: 3px; }
+.platform-account .platform-error { color: #9c3829; }
+.platform-account .platform-success { color: #24552c; }
+.platform-privacy { padding: 22px; background: #f0f0e2; border-radius: 6px; border: 1px solid #d3d8c6; }
+.platform-privacy summary { cursor: pointer; font-weight: 600; }
+.platform-privacy p { font-size: 14px; }
+.platform-privacy p:last-child { margin-bottom: 0; }
+.platform-journeys,
+.platform-reports { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.platform-journey { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; padding: 18px; border: 1px solid #cbd2bd; border-radius: 6px; color: #182f36; background: #f7f6ec; text-align: left; font: 15px/1.5 "DM Sans", sans-serif; cursor: pointer; }
+.platform-journey:hover { background: #ecefdb; }
+.platform-journey:disabled { cursor: default; }
+.platform-journey strong { display: block; font-size: 17px; }
+.platform-journey span span { display: block; color: #52644b; font-size: 14px; }
+.platform-journey__progress { flex-shrink: 0; text-align: right; font-size: 14px; }
+.platform-reports > li { padding: 18px; background: #eff4f4; border: 1px solid #cbd2bd; border-radius: 6px; }
+.platform-reports blockquote { margin: 0 0 16px; padding-left: 12px; border-left: 3px solid #9baa7e; color: #182f36; white-space: pre-wrap; }
+.platform-status { display: flex; align-items: flex-start; gap: 10px; padding: 14px 18px; border: 1px solid #cbd2bd; border-radius: 6px; background: #f8f7ed; }
+.platform-status__dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 8px; background: #45663d; flex: 0 0 8px; }
+.platform-status strong { font-size: 14px; font-weight: 600; line-height: 1.6; }
+.platform-status p { margin: 4px 0 0; color: #52604a; font-size: 14px; line-height: 1.6; }
+.platform-status--error,
+.platform-status--conflict { border-color: #ca9b79; background: #fff5e9; }
+.platform-status--error .platform-status__dot,
+.platform-status--conflict .platform-status__dot { background: #ad532d; }
+.platform-status--saving .platform-status__dot,
+.platform-status--loading .platform-status__dot { background: #9a6d29; }
+.platform-status--guest .platform-status__dot,
+.platform-status--practice .platform-status__dot { background: #697d66; }
+.platform-status__body { min-width: 0; }
+.platform-account :focus-visible,
+.platform-status :focus-visible { outline: 3px solid #bc743d; outline-offset: 4px; }
+@media (max-width: 600px) {
+  .platform-account { padding: 22px 18px; }
+  .platform-journey { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .platform-journey__progress { text-align: left; }
+  .platform-actions { display: grid; }
+  .platform-status { padding: 12px 14px; }
+}
+
+.account-return-notice { padding: .7rem 1rem; background: #e8eff0; color: #192f34; font: 1rem/1.5 system-ui, sans-serif; }
+.account-return-notice button { margin-inline-start: .5rem; color: inherit; text-decoration: underline; }

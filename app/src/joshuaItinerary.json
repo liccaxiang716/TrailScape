@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Trailhead \u2192 Boulder approach",
+    "instruction": "Begin at the Barker Dam trailhead and follow the mapped access path through the boulders to the northern approach.",
+    "terrain": "Compact dirt + granite surfaces",
+    "feature": "Monzogranite outcrops",
+    "start": 0,
+    "end": 0.180704169
+  },
+  {
+    "title": "Boulders \u2192 Barker Dam viewpoint",
+    "instruction": "Continue north through the granite outcrops toward the reservoir viewpoint. The route includes uneven rock and steps.",
+    "terrain": "Granite steps + compact dirt",
+    "feature": "Historic reservoir viewpoint",
+    "start": 0.180704169,
+    "end": 0.398108234
+  },
+  {
+    "title": "Dam viewpoint \u2192 Desert basin",
+    "instruction": "Follow the loop around the western side, descending between boulders toward the open desert basin.",
+    "terrain": "Granite steps \u2192 sandy terrain",
+    "feature": "Seasonal-water landscape",
+    "start": 0.398108234,
+    "end": 0.560258825
+  },
+  {
+    "title": "Desert basin \u2192 Southern wash",
+    "instruction": "Continue south along the mapped loop through open desert terrain toward the southern wash.",
+    "terrain": "Sandy wash + compact dirt",
+    "feature": "Desert plants and open views",
+    "start": 0.560258825,
+    "end": 0.720056055
+  },
+  {
+    "title": "Southern wash \u2192 Return path",
+    "instruction": "Stay on the Barker Dam loop past its connector junction and rejoin the access path toward the trailhead.",
+    "terrain": "Sandy/rocky path + compact dirt",
+    "feature": "Loop-to-access-path junction",
+    "start": 0.720056055,
+    "end": 0.919565291
+  },
+  {
+    "title": "Return path \u2192 Trailhead",
+    "instruction": "Retrace the remaining mapped access path to the Barker Dam parking area to finish the walk.",
+    "terrain": "Compact dirt + rocky sections",
+    "feature": "Return to the starting point",
+    "start": 0.919565291,
+    "end": 1
+  }
+]

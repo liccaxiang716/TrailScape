@@ -1,0 +1,32 @@
+@media screen {
+  .app-shell .prepare-trailhead {display:flex; align-items:baseline; gap:.45rem; color:var(--muted); line-height:1.45; margin:.3rem 0 .8rem;}
+  .prepare-trailhead svg {flex:none; align-self:flex-start; margin-top:.18rem; color:var(--accent);}
+  .prepare-trailhead strong {color:var(--ink); font-weight:530;}
+  .app-shell .prepare-tools {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.3rem .7rem;}
+  .prepare-tools button.text-link {display:inline-flex; align-items:center; gap:.35rem; margin:0; min-height:2.75rem;}
+  .app-shell .route-primary-actions:has(.prepare-tools) {margin:.9rem 0 .6rem; scroll-margin-top:1rem;}
+  .route-primary-actions:has(.prepare-tools) > .button-secondary + .button-secondary {margin-top:.4rem;}
+  .prepare-fold {background:var(--field-sheet); color:var(--ink); margin:.6rem 0; border:1px solid var(--field-edge); border-radius:.65rem;}
+  .prepare-fold > summary {display:flex; align-items:center; gap:.65rem; min-height:3.5rem; padding:.65rem .8rem; list-style:none; cursor:pointer;}
+  .prepare-fold > summary::-webkit-details-marker {display:none;}
+  .prepare-fold > summary:focus-visible,.app-shell .prepare-jump:focus-visible {outline:2px solid var(--accent); outline-offset:2px;}
+  .prepare-fold-icon {display:grid; place-items:center; flex:none; width:2.2rem; height:2.2rem; border-radius:.6rem; color:var(--accent); background:var(--accent-pale);}
+  .prepare-fold-icon .place-emblem {width:2.2rem; height:2.2rem;}
+  .prepare-fold-caption {flex:1; min-width:0;}
+  .prepare-fold-caption strong,.prepare-fold-caption small {display:block;}
+  .prepare-fold-caption strong {font:550 1rem/1.32 var(--interface-type,sans-serif);}
+  .prepare-fold-caption small {margin-top:.1rem; font:440 .83rem/1.4 var(--interface-type,sans-serif); color:var(--muted);}
+  .prepare-fold-chevron {flex:none; color:var(--accent);}
+  .prepare-fold[open] > summary .prepare-fold-chevron {transform:rotate(180deg);}
+  .prepare-fold-content {padding:.15rem .8rem .8rem;}
+  .prepare-fold-content .personal-plan {margin:.65rem 0;}
+  .prepare-walking-time {font-size:.9rem; color:var(--muted);}
+  .explore-page .prepare-jump {display:none;}
+  .app-shell .explore-page:is([data-view="route"],[data-view="simulation"],[data-view="ready"]) .trail-panel {animation:none; opacity:1;}
+}
+@media screen and (max-width:900px) {
+  .app-shell .explore-page .prepare-jump {display:flex; align-items:center; gap:.4rem; min-height:2.65rem; padding:.35rem .65rem; margin:0 0 .7rem; color:var(--ink); background:var(--field-sheet); border:1px solid var(--field-edge); border-radius:.5rem; font-size:.87rem; text-decoration:none;}
+  .prepare-jump span {min-width:0; flex:1;}
+  .prepare-jump > svg,.prepare-jump strong {color:var(--accent); flex:none;}
+  .prepare-jump strong {font-weight:530; text-decoration:underline; text-underline-offset:.18em;}
+}

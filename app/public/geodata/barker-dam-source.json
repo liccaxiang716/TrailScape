@@ -1,0 +1,283 @@
+{
+  "route": {
+    "id": "barker-dam-loop",
+    "name": "Barker Dam Loop",
+    "sourceURL": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0",
+    "sourceFeatureIds": [
+      32649
+    ],
+    "clockwise": false,
+    "direction": "Counterclockwise",
+    "lengthMeters": 2037.87,
+    "officialDistanceMiles": 1.1,
+    "officialDurationMinutes": 45,
+    "officialDurationRangeMinutes": [
+      30,
+      45
+    ],
+    "officialElevationGainFeet": 50,
+    "officialElevationGainMeters": 15.2,
+    "officialDifficulty": "Easy",
+    "officialRouteURL": "https://www.nps.gov/jotr/planyourvisit/barker-dam-trail.htm",
+    "dataRetrieved": "2026-11-09",
+    "sourceVertexCount": 482,
+    "routeVertexCount": 549,
+    "sourceTraceLengthMeters": 1783.967,
+    "geometryMethod": "Original NPS Barker Dam feature retained, followed by return along its mapped access stem. Source loop endpoint normalized to its earlier source edge across a 0.617m lateral offset within stated source accuracy. One source-edge split point added; no off-trail route constructed.",
+    "accuracy": "NPS states differential-GPS source accuracy >=50cm and <1m. This source geometry is not a live-condition or navigation certification.",
+    "junctionNormalizationOffsetMeters": 0.616772,
+    "surface": "Compact dirt, granite boulders, sandy washes",
+    "surfaceSourceLabel": "Earth",
+    "sourceMethod": "GNSS Leica GPS ground",
+    "sourceEditDate": "2026-10-05T21:55:22+00:00",
+    "mappedDistanceNote": "NPS describes 1.1mi. The complete mapped walk is about 1.27mi because the supplied NPS feature omits the repeated access-stem return; the map includes that return.",
+    "accessibility": "Not wheelchair accessible; strollers prohibited. Compact dirt transitions to granite steps and sandy washes.",
+    "conditionsURL": "https://www.nps.gov/jotr/planyourvisit/conditions.htm",
+    "trailhead": "Barker Dam parking area",
+    "access": "Parking and vault restrooms at Barker Dam trailhead.",
+    "shade": "Minimal shade",
+    "waterNote": "Barker Dam reservoir is often dry; water is seasonal after rainfall."
+  },
+  "routeVertexCount": 549,
+  "startCoordinate": [
+    -116.14203011012476,
+    34.02520085202901
+  ],
+  "closed": true,
+  "clockwiseSignedArea": 1.2049198176100617e-05,
+  "sourceFeatureIds": [
+    32649
+  ],
+  "sourceOriginalVertices": 482,
+  "sourceFeature": {
+    "OBJECTID": 32649,
+    "name": "Barker Dam",
+    "surface": "Earth",
+    "method": "GNSS Leica GPS ground",
+    "accuracy": ">=50cm and <1m"
+  },
+  "normalization": {
+    "earlierSourceEdgeIndexes": [
+      65,
+      66
+    ],
+    "normalizedPoint": [
+      -116.14331935118527,
+      34.027149334240605
+    ],
+    "lateralOffsetMeters": 0.6167724982204296,
+    "reason": "Official mapped loop returns to within stated source positional accuracy of its access stem but omits the stem return. Return is reconstructed on that existing mapped stem, with a sub-meter seam normalization.",
+    "returnStemOriginalIndexes": [
+      65,
+      64,
+      63,
+      62,
+      61,
+      60,
+      59,
+      58,
+      57,
+      56,
+      55,
+      54,
+      53,
+      52,
+      51,
+      50,
+      49,
+      48,
+      47,
+      46,
+      45,
+      44,
+      43,
+      42,
+      41,
+      40,
+      39,
+      38,
+      37,
+      36,
+      35,
+      34,
+      33,
+      32,
+      31,
+      30,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  "discoveryStops": [
+    {
+      "id": "boulders",
+      "title": "Boulder Approach",
+      "routeIndex": 97,
+      "coordinate": [
+        -116.14368429665022,
+        34.02807986127899
+      ],
+      "distanceMeters": 368.252,
+      "progress": 0.180704169,
+      "setting": "Granite outcrops on the mapped northern approach.",
+      "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+    },
+    {
+      "id": "dam",
+      "title": "Barker Dam Viewpoint",
+      "routeIndex": 219,
+      "coordinate": [
+        -116.1461271402942,
+        34.03069129745315
+      ],
+      "distanceMeters": 811.293,
+      "progress": 0.398108234,
+      "setting": "Northern trail overlook beside the historic reservoir; water may be absent.",
+      "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+    },
+    {
+      "id": "desert",
+      "title": "Desert Basin",
+      "routeIndex": 311,
+      "coordinate": [
+        -116.14752034036908,
+        34.02855155312092
+      ],
+      "distanceMeters": 1141.735,
+      "progress": 0.560258825,
+      "setting": "Open western portion of the loop among Mojave desert plant communities.",
+      "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+    },
+    {
+      "id": "wash",
+      "title": "Southern Wash",
+      "routeIndex": 400,
+      "coordinate": [
+        -116.14630778402245,
+        34.026919506994574
+      ],
+      "distanceMeters": 1467.381,
+      "progress": 0.720056055,
+      "setting": "Southern loop near the mapped Echo T connector and sandy desert terrain.",
+      "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+    },
+    {
+      "id": "return",
+      "title": "Trailhead Return",
+      "routeIndex": 504,
+      "coordinate": [
+        -116.14289136937757,
+        34.026442048128516
+      ],
+      "distanceMeters": 1873.954,
+      "progress": 0.919565291,
+      "setting": "Return along the same mapped access stem toward Barker Dam parking area.",
+      "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+    }
+  ],
+  "itinerary": [
+    {
+      "title": "Trailhead \u2192 Boulder approach",
+      "instruction": "Begin at the Barker Dam trailhead and follow the mapped access path through the boulders to the northern approach.",
+      "terrain": "Compact dirt + granite surfaces",
+      "feature": "Monzogranite outcrops",
+      "start": 0,
+      "end": 0.180704169
+    },
+    {
+      "title": "Boulders \u2192 Barker Dam viewpoint",
+      "instruction": "Continue north through the granite outcrops toward the reservoir viewpoint. The route includes uneven rock and steps.",
+      "terrain": "Granite steps + compact dirt",
+      "feature": "Historic reservoir viewpoint",
+      "start": 0.180704169,
+      "end": 0.398108234
+    },
+    {
+      "title": "Dam viewpoint \u2192 Desert basin",
+      "instruction": "Follow the loop around the western side, descending between boulders toward the open desert basin.",
+      "terrain": "Granite steps \u2192 sandy terrain",
+      "feature": "Seasonal-water landscape",
+      "start": 0.398108234,
+      "end": 0.560258825
+    },
+    {
+      "title": "Desert basin \u2192 Southern wash",
+      "instruction": "Continue south along the mapped loop through open desert terrain toward the southern wash.",
+      "terrain": "Sandy wash + compact dirt",
+      "feature": "Desert plants and open views",
+      "start": 0.560258825,
+      "end": 0.720056055
+    },
+    {
+      "title": "Southern wash \u2192 Return path",
+      "instruction": "Stay on the Barker Dam loop past its connector junction and rejoin the access path toward the trailhead.",
+      "terrain": "Sandy/rocky path + compact dirt",
+      "feature": "Loop-to-access-path junction",
+      "start": 0.720056055,
+      "end": 0.919565291
+    },
+    {
+      "title": "Return path \u2192 Trailhead",
+      "instruction": "Retrace the remaining mapped access path to the Barker Dam parking area to finish the walk.",
+      "terrain": "Compact dirt + rocky sections",
+      "feature": "Return to the starting point",
+      "start": 0.919565291,
+      "end": 1
+    }
+  ],
+  "finish": {
+    "routeIndex": 548,
+    "coordinate": [
+      -116.14203011012476,
+      34.02520085202901
+    ],
+    "progress": 1
+  },
+  "finalReturnMeters": 163.915,
+  "contextBounds": [
+    -116.16,
+    34.022,
+    -116.132,
+    34.038
+  ],
+  "contextFeatureCount": 5,
+  "sourceMetadataURL": "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails/FeatureServer/0?f=pjson",
+  "routeGuideURL": "https://www.nps.gov/jotr/planyourvisit/barker-dam-trail.htm",
+  "trailheadURL": "https://www.nps.gov/places/barker-dam-trailhead.htm",
+  "botanicalGuideURL": "https://www.nps.gov/jotr/learn/nature/barker-dam-loop.htm",
+  "sourceAttribution": "National Park Service, National Geospatial Program, public Trails dataset. Maintained by NPS park units and regional GIS programs.",
+  "files": {
+    "route": "barker-dam-route.geojson",
+    "context": "joshua-context.geojson",
+    "gpx": "barker-dam.gpx"
+  },
+  "notIncluded": "No DEM, observed elevation profile, live GPS, live water level, or current trail conditions."
+}

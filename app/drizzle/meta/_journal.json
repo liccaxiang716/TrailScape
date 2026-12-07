@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794425693731,
+      "tag": "0000_youthful_betty_brant",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795732340723,
+      "tag": "0001_photo_worlds",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796082891792,
+      "tag": "0002_scene_quality",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796274226814,
+      "tag": "0003_pages_account",
+      "breakpoints": true
+    }
+  ]
+}

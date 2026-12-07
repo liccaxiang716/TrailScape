@@ -1,0 +1,39 @@
+/* Leave the figure visible under the story marker at the same coordinate. */
+.walk-scene-pin { margin-left: 28px; margin-top: -20px; }
+.walk-scene-pin::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  left: calc(50% - 7px);
+  top: calc(50% + 6px);
+  width: 2px;
+  height: 26px;
+  transform: rotate(48deg);
+  transform-origin: top center;
+  background: #f9faf0;
+  box-shadow: 1px 0 2px #38534b80;
+  z-index: -1;
+}
+.terrain-moment-pin[data-arrived] {
+  outline: 2px solid var(--map-discovery);
+  outline-offset: 3px;
+}
+.walk-story-cta {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + .45rem);
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  min-height: 2.5rem;
+  padding: .4rem .65rem;
+  white-space: nowrap;
+  border: 1px solid #bcaebb;
+  border-radius: .5rem;
+  background: var(--map-casing);
+  color: #5c4056;
+  box-shadow: 0 2px 7px #1e312e30;
+  font: 510 .88rem/1.25 var(--interface-type, sans-serif);
+}
+.walk-story-cta:focus-visible { outline: 3px solid var(--map-route); outline-offset: 2px; }

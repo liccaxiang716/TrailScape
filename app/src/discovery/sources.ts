@@ -1,0 +1,26 @@
+export const parkSources = {
+  woodpecker: { title: "Acorn woodpeckers in Yosemite", url: "https://www.nps.gov/yose/blogs/acorn-woodpecker.htm" },
+  lowerfall: { title: "Lower Yosemite Fall", url: "https://www.nps.gov/places/000/lower-yosemite-fall-trailhead.htm" },
+  valleyloop: { title: "The Valley Loop Trail", url: "https://www.nps.gov/yose/planyourvisit/valleylooptrail.htm" },
+  pine: { title: "Recognizing ponderosa pine", url: "https://www.nps.gov/articles/000/ponderosa-pine.htm" },
+  dipper: { title: "The American dipper", url: "https://www.nps.gov/articles/000/klmn_american-dipper.htm" },
+  jgeology: { title: "How the boulders formed", url: "https://www.nps.gov/jotr/learn/nature/geologicformations.htm" },
+  dam: { title: "Barker Dam’s history", url: "https://www.nps.gov/jotr/learn/news/barker-dam-restoration.htm" },
+  jtree: { title: "Joshua trees and their moths", url: "https://www.nps.gov/jotr/learn/nature/jtrees.htm" },
+  wash: { title: "Water and desert sediment", url: "https://www.nps.gov/places/paackuvuhuk.htm" },
+  watershed: { title: "The Merced watershed", url: "https://www.nps.gov/yose/learn/nature/watersheds.htm" },
+  ygeology: { title: "The geology of Yosemite Valley", url: "https://www.nps.gov/yose/learn/nature/geology.htm" },
+  mirror: { title: "Mirror Lake through the seasons", url: "https://www.nps.gov/yose/planyourvisit/mirrorlaketrail.htm" },
+  snow: { title: "Snowmelt and river levels", url: "https://www.nps.gov/yose/learn/nature/flooding.htm" },
+  vernal: { title: "The paths around Vernal Fall", url: "https://www.nps.gov/yose/planyourvisit/vernalnevadatrail.htm" },
+  cottonwood: { title: "The history of Cottonwood Spring", url: "https://www.nps.gov/jotr/planyourvisit/cottonwood.htm" },
+  oases: { title: "Life in a fan palm oasis", url: "https://www.nps.gov/jotr/learn/nature/oases.htm" },
+  creosote: { title: "How creosote grows", url: "https://www.nps.gov/jotr/learn/nature/creosote.htm" },
+  ryan: { title: "Ryan Mountain’s geology and views", url: "https://www.nps.gov/places/ryan-mountain-trailhead.htm" },
+  bighorn: { title: "Desert bighorn sheep", url: "https://www.nps.gov/jotr/learn/nature/bighorn.htm" },
+  skull: { title: "How Skull Rock formed", url: "https://www.nps.gov/places/geology-skull-rock.htm" },
+  brochure: { title: "The park’s geologic history", url: "https://www.nps.gov/jotr/planyourvisit/park-map-and-brochure.htm" },
+  oak: { title: "Black oak stewardship", url: "https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm" },
+} as const;
+
+export type ParkSource = keyof typeof parkSources;

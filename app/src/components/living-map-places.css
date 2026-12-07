@@ -1,0 +1,68 @@
+.living-map-places > p {
+  margin: .85rem 0 1.2rem;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.living-map-places ol {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #d8d0d6;
+  list-style: none;
+}
+.living-map-places li {
+  border-bottom: 1px solid #d8d0d6;
+}
+.living-map-places li > button {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .65rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: .65rem .2rem;
+  color: #604359;
+  text-align: start;
+}
+.living-map-places li > button:hover,
+.living-map-places li > button[aria-pressed="true"] {
+  background: #f2eaf0;
+}
+.living-map-number {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #a9909e;
+  border-radius: 50%;
+  background: #f2eaf0;
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+.living-map-places li > button[aria-pressed="true"] .living-map-number {
+  background: #68485e;
+  color: #fff;
+}
+.living-map-label {
+  display: grid;
+  gap: .15rem;
+  color: var(--ink);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.living-map-label strong { font-size: 1rem; }
+.living-map-label small { color: #586363; font-size: .875rem; }
+.living-map-places .living-map-contribution { margin-bottom: .4rem; }
+.living-map-collection {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2.75rem;
+  padding: .3rem 0;
+  color: #604359;
+  font-size: .9375rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}

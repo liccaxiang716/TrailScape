@@ -1,0 +1,52 @@
+[
+  {
+    "id": "boulders",
+    "title": "Boulder Approach",
+    "routeIndex": 97,
+    "coordinate": [-116.14368429665022, 34.02807986127899],
+    "distanceMeters": 368.252,
+    "progress": 0.180704169,
+    "setting": "Granite outcrops on the mapped northern approach.",
+    "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+  },
+  {
+    "id": "dam",
+    "title": "Barker Dam Viewpoint",
+    "routeIndex": 219,
+    "coordinate": [-116.1461271402942, 34.03069129745315],
+    "distanceMeters": 811.293,
+    "progress": 0.398108234,
+    "setting": "Northern trail overlook beside the historic reservoir; water may be absent.",
+    "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+  },
+  {
+    "id": "desert",
+    "title": "Desert Basin",
+    "routeIndex": 311,
+    "coordinate": [-116.14752034036908, 34.02855155312092],
+    "distanceMeters": 1141.735,
+    "progress": 0.560258825,
+    "setting": "Open western portion of the loop among Mojave desert plant communities.",
+    "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+  },
+  {
+    "id": "wash",
+    "title": "Southern Wash",
+    "routeIndex": 400,
+    "coordinate": [-116.14630778402245, 34.026919506994574],
+    "distanceMeters": 1467.381,
+    "progress": 0.720056055,
+    "setting": "Southern loop near the mapped Echo T connector and sandy desert terrain.",
+    "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+  },
+  {
+    "id": "return",
+    "title": "Trailhead Return",
+    "routeIndex": 504,
+    "coordinate": [-116.14289136937757, 34.026442048128516],
+    "distanceMeters": 1873.954,
+    "progress": 0.919565291,
+    "setting": "Return along the same mapped access stem toward Barker Dam parking area.",
+    "positionNote": "Editorial discovery stop on sourced trail; not a surveyed NPS point of interest."
+  }
+]

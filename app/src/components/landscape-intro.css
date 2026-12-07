@@ -1,0 +1,108 @@
+.landscape-intro {
+  --intro-ink: #23362e;
+  --intro-edge: #cdcfc2;
+  display: grid;
+  grid-template-columns: minmax(13rem, .93fr) minmax(0, 1.6fr);
+  margin: 0 0 clamp(.9rem, 1.7vw, 1.55rem);
+  color: var(--intro-ink);
+  background: #fcfbf6;
+  border: 1px solid var(--intro-edge);
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+}
+.intro-photo {position: relative; min-height: 12rem; margin: 0; background: #a4ada0;}
+.intro-photo img {position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;}
+.landscape-intro[data-park="rainier"] .intro-photo img {object-position: 50% 16%;}
+.intro-photo figcaption {
+  position: absolute; inset: auto 0 0; display: grid; gap: .6rem;
+  padding: 3rem clamp(1rem, 1.8vw, 1.65rem) 1.1rem;
+  background: linear-gradient(transparent, #122228d9 60%, #122228f2);
+  color: white; font-family: var(--interface-type, sans-serif);
+}
+.app-shell .landscape-intro .intro-photo h2 {
+  margin: 0; max-width: 21ch; color: white; text-wrap: balance;
+  font: 520 clamp(1.45rem, 1.1rem + 1.2vw, 2.3rem)/1.08 var(--interface-type, sans-serif);
+  letter-spacing: -.025em;
+}
+.intro-photo figcaption span {display: flex; align-items: center; gap: .35rem; font-size: .82rem; line-height: 1.35; color: #f1f5f1;}
+.intro-guide {min-width: 0; padding: clamp(1rem, 1.7vw, 1.6rem); font-family: var(--interface-type, sans-serif);}
+.intro-guide .intro-character {margin: .85rem 0; padding-bottom: .85rem; border-bottom: 1px solid #d8dfdc; color: #364940; font-size: 1rem; line-height: 1.5; max-width: 72ch;}
+.app-shell .intro-guide .intro-season-heading {margin: 0 0 .45rem; font: 550 .92rem/1.4 var(--interface-type, sans-serif); color: var(--intro-ink); letter-spacing: 0;}
+.intro-seasons {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .45rem;}
+.intro-seasons button {
+  display: flex; flex-direction: column; align-items: stretch; min-width: 0;
+  border: 1px solid var(--intro-edge); border-radius: 6px; padding: 0 0 .45rem; overflow: hidden;
+  color: var(--intro-ink); background: #fff; text-align: left; font-family: inherit;
+}
+.intro-seasons button:hover {background: #f3f3e9; border-color: #758476;}
+.intro-seasons button[aria-pressed="true"] {border-color: #355447; box-shadow: inset 0 0 0 1px #355447; background: #eef3ec;}
+.intro-seasons button:focus-visible, .intro-sources summary:focus-visible {outline: 3px solid var(--map-route); outline-offset: 2px;}
+.intro-seasons .season-scene {width: 100%; height: clamp(2.7rem, 4.5vw, 4.5rem); display: block; background: #f1f1e9;}
+.intro-season-name {display: flex; align-items: center; gap: .25rem; font-weight: 600; line-height: 1.3; font-size: .89rem; margin: .35rem .55rem .13rem;}
+.intro-cue {margin: 0 .55rem; font-size: .8rem; line-height: 1.25; color: #435248;}
+.intro-guide .intro-reading {margin: .68rem 0 .3rem; color: #324138; font-size: .94rem; line-height: 1.45;}
+.intro-reading strong {font-weight: 600; margin-right: .3em;}
+.intro-sources {margin-top: .28rem; color: #4b5b50; font-size: .8rem; line-height: 1.5;}
+.intro-sources summary {width: fit-content; padding: .2rem 0; cursor: pointer;}
+.intro-sources ul {margin: .35rem 0 .15rem; padding-left: 1.1rem;}
+.intro-sources a {color: #324e42; text-decoration: underline; text-underline-offset: 2px;}
+.app-shell .modal.landscape-preview-modal {width: min(58rem, 100%); padding: clamp(1.1rem, 3vw, 2rem); background: #f8f8f1;}
+.landscape-preview-modal > header {padding-right: 2.3rem; margin-bottom: 1rem;}
+.app-shell .landscape-preview-modal > header h2 {margin: 0 0 .2rem;}
+.landscape-preview-modal > header p {margin: 0; font-size: .95rem; color: #4c5a51;}
+.landscape-preview-modal .intro-guide {padding: 1rem;}
+.preview-walk-overview h3 {margin: 0 0 .45rem;}
+@media (max-width: 760px) {
+  .landscape-intro {grid-template-columns: 1fr;}
+  .intro-photo {min-height: 0; height: clamp(11rem, 40vw, 14.5rem);}
+  .intro-photo figcaption {padding: 2.5rem 1rem .8rem; gap: .35rem;}
+  .intro-guide {padding: 1rem;}
+  .intro-seasons .season-scene {height: clamp(2.65rem, 9vw, 4.25rem);}
+}
+@media (max-width: 510px) {
+  .intro-seasons {grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem;}
+  .intro-seasons button {display: grid; grid-template-columns: 2.85rem 1fr; align-content: center; column-gap: .38rem; padding: .32rem; min-height: 3.45rem;}
+  .intro-seasons .season-scene {grid-row: 1 / span 2; align-self: center; width: 2.85rem; height: 2.25rem; border-radius: 3px;}
+  .intro-season-name, .intro-cue {margin: 0;}
+  .intro-season-name {font-size: .88rem;}
+  .intro-cue {font-size: .77rem; margin-top: .13rem;}
+}
+@media (max-width: 375px) {
+  .intro-seasons button {display: flex; gap: .15rem; padding: .35rem;}
+  .intro-seasons .season-scene {width: 100%; height: 2.4rem;}
+}
+.app-shell .explore-page[data-view="overview"] .landscape-opening,
+.app-shell .landscape-preview-modal .landscape-opening {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(19rem, 30rem);
+  align-items: center; gap: .55rem 1rem;
+}
+.landscape-opening .landscape-opening-signatures {min-width: 0;}
+.landscape-opening .signature-item {align-items: center; flex-direction: row; justify-content: center; gap: .45rem;}
+.landscape-opening .signature-label {font-size: .91rem; text-align: left;}
+.landscape-opening .landscape-glyph {width: 2.35rem; height: 1.8rem;}
+.app-shell .landscape-opening .guide-jump {
+  display: inline-flex; align-items: center; gap: .35rem; color: #37535a;
+  font: 500 .9rem/1.4 var(--interface-type, sans-serif); text-decoration: underline;
+  text-underline-offset: .18em; margin-top: .35rem;
+}
+.guide-jump:focus-visible, .landscape-intro:focus-visible {outline: 3px solid var(--map-route); outline-offset: 2px;}
+.explore-page[data-view="overview"] .landscape-intro, .landscape-preview-modal .landscape-intro {margin-top: 1rem; scroll-margin-top: 1rem;}
+.landscape-intro .intro-character {margin-top: 0;}
+.preview-terrain-workspace {border: 1px solid var(--field-edge, #bcc8c7); border-radius: .75rem; overflow: hidden; background: white;}
+.preview-model-stage {height: clamp(14rem, 35svh, 22rem); position: relative; background: radial-gradient(ellipse at 50% 68%, #e8ece5, #eff3f0 72%);}
+.preview-model-toolbar {display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; padding: .45rem .75rem; border-top: 1px solid var(--field-edge, #bcc8c7);}
+.preview-model-toolbar > span {display: inline-flex; align-items:center; gap: .4rem; font-size: .86rem; color: #41545a;}
+@media (max-width: 720px) {
+  .app-shell .explore-page[data-view="overview"] .landscape-opening,
+  .app-shell .landscape-preview-modal .landscape-opening {grid-template-columns: minmax(0, 1fr);}
+  .landscape-opening .landscape-opening-signatures {max-width: 31rem; margin-block: .25rem;}
+  .landscape-opening .signature-item {gap: .3rem; justify-content: flex-start;}
+  .landscape-opening .signature-label {font-size: .875rem;}
+  .app-shell .landscape-preview-modal .landscape-opening {padding-right: 0;}
+  .landscape-preview-modal .landscape-opening h2 {padding-right: 2.5rem;}
+}
+@media (max-width: 480px) {
+  .landscape-opening .landscape-glyph {width: 1.95rem; height: 1.5rem;}
+  .preview-model-toolbar {justify-content: center;}
+}

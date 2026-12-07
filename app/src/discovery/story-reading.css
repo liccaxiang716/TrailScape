@@ -1,0 +1,37 @@
+.walk-reading {
+  --reading-ink:#174e52;
+  border:1px solid #c8d9d9; border-radius:.8rem; margin:1rem 0;
+  background:#f4f8f8; color:#1a3036;
+}
+.app-shell[data-active-trail^="joshua"] .walk-reading { --reading-ink:var(--map-discovery); background:#f5f1f5; border-color:#d6cad5; }
+.walk-reading summary { display:flex; align-items:center; gap:.68rem; cursor:pointer; padding:.82rem; list-style:none; }
+.walk-reading summary::-webkit-details-marker { display:none; }
+.walk-reading summary:focus-visible,.reading-clues button:focus-visible { outline:2px solid var(--reading-ink); outline-offset:2px; }
+.walk-reading .reading-icon { display:grid; place-items:center; flex:none; width:2.25rem; height:2.25rem; border-radius:.62rem; color:var(--reading-ink); background:#fff; }
+.walk-reading summary>span:nth-child(2) { flex:1; min-width:0; }
+.walk-reading summary strong,.reading-clues button strong { display:block; font:550 1rem/1.32 var(--interface-type,inherit); letter-spacing:-.01em; }
+.walk-reading small { display:block; font-size:.79rem; font-weight:500; line-height:1.5; color:var(--reading-ink); }
+.reading-toggle { flex:none; color:var(--reading-ink); }
+.walk-reading[open] .reading-toggle { transform:rotate(180deg); }
+.reading-body { padding:0 .86rem .86rem; }
+.app-shell .reading-body>p,.app-shell .field-reading .story-copy,.app-shell .recall-prompt>p { color:#243940; font-size:1rem; line-height:1.5; margin:0 0 .55rem; }
+.app-shell .story-credit { display:inline-flex; align-items:center; gap:.3rem; text-underline-offset:3px; color:#365a63; font-size:.8rem; line-height:1.5; }
+.reading-clues { border-top:1px solid #cbd8d9; margin-top:.8rem; padding-top:.7rem; }
+.app-shell .reading-clues h4 { font-size:.94rem; margin:0 0 .3rem; }
+.reading-clues ul { list-style:none; margin:0; padding:0; }
+.reading-clues li+li { border-top:1px solid #d5dede; }
+.reading-clues button { display:flex; justify-content:space-between; gap:.5rem; align-items:center; padding:.55rem .15rem; width:100%; color:#21383e; border:0; background:transparent; text-align:left; cursor:pointer; }
+.reading-clues button:hover strong { text-decoration:underline; }
+.reading-clues button small { color:#52666a; }
+.app-shell .field-reading h4 { font-size:1.22rem; line-height:1.17; margin:0 0 .45rem; }
+.field-reading { margin:0 0 .75rem; }
+.field-reading-state { margin:.6rem 0; font-size:.94rem; }
+.app-shell .discovery-card:has(.field-reading) { max-height:94%; overflow-y:auto; overscroll-behavior:contain; }
+.app-shell .locked-card .field-story-title { font-weight:550; font-size:1.08rem; color:#1f3c43; line-height:1.27; margin:.45rem 0 .25rem; }
+.app-shell .recall-prompt { padding:.8rem; margin:.65rem 0 1rem; border:1px solid #ccdadc; background:#f5f8f8; border-radius:.65rem; }
+.recall-prompt label,.recall-prompt select { display:block; font-size:.875rem; }
+.recall-prompt label { margin-bottom:.25rem; color:#36545a; }
+.recall-prompt select { border:1px solid #a4b7b9; border-radius:.38rem; background:#fff; color:#21383e; padding:.4rem; max-width:100%; font:inherit; }
+.app-shell .recall-prompt>p { margin:.6rem 0 0; }
+.app-shell .fragment-list button .fragment-headline { display:block; color:#476069; margin-top:.15rem; font-size:.8rem; font-weight:450; }
+.practice-reading-label { display:block; color:#496268; margin:.35rem 0; font-size:.82rem; }

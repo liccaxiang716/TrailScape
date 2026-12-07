@@ -1,0 +1,234 @@
+.photo-worlds {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: clamp(22px, 4vw, 56px);
+  color: #20353b;
+}
+.photo-title {
+  margin: 1.4rem 0 1.7rem;
+}
+.photo-title p {
+  color: var(--accent, #25566c);
+  margin: 0;
+  font-weight: 650;
+}
+.photo-title h1 {
+  margin: 0.25rem 0 0.65rem;
+  color: #203d4d;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+.photo-title span,
+.world-panel p,
+.world-library p,
+.scan-pane p {
+  color: #495865;
+  line-height: 1.5;
+}
+.world-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.world-panel,
+.world-library,
+.scan-pane {
+  background: #ffffff;
+  border: 1px solid #c9c9bd;
+  border-radius: 12px;
+  padding: clamp(16px, 2.4vw, 28px);
+}
+.world-panel > svg {
+  color: var(--accent, #25566c);
+}
+.world-panel h2,
+.world-library h2 {
+  font-size: 1.38rem;
+  letter-spacing: -0.025em;
+  margin: 0.5rem 0;
+}
+.world-panel p {
+  margin: 0.4rem 0 0.85rem;
+}
+.world-panel .button-primary,
+.world-panel .button-secondary,
+.world-library .button-secondary {
+  width: auto;
+  min-height: 44px;
+}
+.world-panel .text-link,
+.world-library .text-link {
+  display: inline-flex;
+  align-items: center;
+}
+.world-library {
+  margin-top: 1rem;
+}
+.world-library ul,
+.photo-thumbs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.world-library li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  border-top: 1px solid #dbd9d0;
+  padding: 0.8rem 0;
+}
+.world-library li > div {
+  margin-right: auto;
+}
+.world-library small {
+  display: block;
+  color: #58606a;
+}
+.photo-thumbs {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+  flex-wrap: wrap;
+}
+.photo-thumbs li {
+  position: relative;
+}
+.photo-thumbs img {
+  width: 76px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.photo-thumbs button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: #fff;
+  color: #293d48;
+  border: 1px solid #889096;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+}
+.world-notice {
+  border-left: 3px solid #9b4d31;
+  padding: 0.5rem 0.8rem;
+  background: #f6ece7;
+}
+.scan-pane {
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+.scan-pane header,
+.scan-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.8rem;
+  flex-wrap: wrap;
+}
+.scan-pane header {
+  justify-content: space-between;
+}
+.scan-pane header strong {
+  overflow-wrap: anywhere;
+}
+.scan-pane header button,
+.scan-controls button,
+.scan-overlay button {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 6px;
+  border: 1px solid #b4bebd;
+  background: #ffffff;
+  color: #29444f;
+  padding: 0.35rem 0.7rem;
+}
+.scan-surface {
+  position: relative;
+  height: clamp(280px, 52vw, 590px);
+  background: #243039;
+}
+.scan-canvas,
+.scan-canvas canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.scan-canvas canvas {
+  touch-action: none;
+  cursor: grab;
+}
+.scan-canvas canvas:active {
+  cursor: grabbing;
+}
+.scan-canvas canvas:focus-visible {
+  outline: 3px solid #f8c77d;
+  outline-offset: -4px;
+}
+.scan-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.7rem;
+  padding: 1.2rem;
+  color: #fff;
+  text-align: center;
+  background: #243039e6;
+}
+.scan-controls button {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.scan-controls button:active {
+  background: #d4e6ea;
+}
+.scan-controls button:last-child {
+  margin-left: auto;
+}
+.scan-pane p {
+  margin: 0;
+  padding: 0 0.9rem 0.8rem;
+  font-size: 0.9rem;
+}
+@media (max-width: 680px) {
+  .world-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scan-controls button:last-child {
+    margin-left: 0;
+  }
+}
+
+.world-quality {
+  margin: 1rem 0 .4rem;
+  padding: 0;
+  border: 0;
+}
+.world-quality legend {
+  margin-bottom: .35rem;
+  font-weight: 650;
+}
+.world-quality label {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: .4rem;
+  padding-right: 1rem;
+  cursor: pointer;
+}
+.world-quality input {
+  accent-color: var(--accent, #25566c);
+}

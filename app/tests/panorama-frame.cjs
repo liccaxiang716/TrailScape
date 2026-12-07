@@ -1,0 +1,52 @@
+const assert = require("node:assert/strict");
+const { buildSync } = require("esbuild");
+const { JSDOM } = require("jsdom");
+
+const dom = new JSDOM("<div></div>", {url:"https://atlas.test", pretendToBeVisual:true});
+for (const name of ["window","document","navigator","HTMLElement"]) {
+  Object.defineProperty(globalThis,name,{value:dom.window[name],configurable:true});
+}
+const React = require("react");
+const { render, screen, fireEvent, cleanup, act } = require("@testing-library/react");
+buildSync({entryPoints:["src/components/ImmersiveStop.tsx"],outfile:".qa/panorama-frame.cjs",bundle:true,packages:"external",format:"cjs",platform:"node",loader:{".css":"empty"},jsx:"automatic"});
+const ImmersiveStop = require("../.qa/panorama-frame.cjs").default;
+const source = "https://example.test/original-photo";
+const scene = {title:"Fall viewpoint",credit:"Photographer",sourceUrl:source,view:{kind:"embed",src:"https://example.test/embed/photo"}};
+let stories = 0, returns = 0;
+let onTimeout;
+const nativeTimer = window.setTimeout.bind(window);
+window.setTimeout = (fn, delay, ...args) => {
+  if (delay === 15000) onTimeout = fn;
+  return nativeTimer(fn,delay,...args);
+};
+const view = inactive => React.createElement(ImmersiveStop,{scene,stopName:"Footbridge",inactive,onStory:()=>stories++,onBack:()=>returns++});
+const app = render(view(false));
+const panel = screen.getByRole("region",{name:"360° view of Footbridge"});
+const original = screen.getByTitle("Interactive 360° photograph of Fall viewpoint");
+act(() => onTimeout());
+fireEvent.click(screen.getByRole("button",{name:"Try again"}));
+const frame = panel.querySelector("iframe");
+assert.notEqual(frame,original);
+fireEvent.load(frame);
+fireEvent.click(screen.getByRole("button",{name:"Explore story"}));
+assert.equal(stories,1);
+app.rerender(view(true));
+assert.equal(panel.getAttribute("aria-hidden"),"true");
+assert.ok(panel.hasAttribute("inert"));
+assert.equal(panel.querySelector("iframe"),frame,"keep the current panoramic gaze while reading");
+app.rerender(view(false));
+assert.equal(panel.querySelector("iframe"),frame);
+assert.equal(document.activeElement,panel);
+assert.equal(screen.getByRole("link",{name:"Open original view"}).href,source);
+Object.defineProperty(window.navigator,"onLine",{value:false,configurable:true});
+fireEvent(window,new window.Event("offline"));
+assert.equal(panel.querySelector("iframe"),null);
+assert.match(screen.getByRole("status").textContent,/Connect to the internet/);
+Object.defineProperty(window.navigator,"onLine",{value:true,configurable:true});
+fireEvent(window,new window.Event("online"));
+assert.ok(panel.querySelector("iframe"));
+fireEvent.keyDown(panel,{key:"Escape"});
+assert.equal(returns,1);
+cleanup();
+dom.window.close();
+console.log("PASS immersive stop keeps the photographic frame and heading while reading, restores focus and recovers from provider or connectivity failures.");

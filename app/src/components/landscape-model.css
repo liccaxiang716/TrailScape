@@ -1,0 +1,32 @@
+.landscape-model {
+  width: 100%; height: 100%; position: relative; overflow: hidden;
+  display: grid; place-items: center; min-height: 0; min-width: 0;
+  cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none;
+}
+.landscape-model:active {cursor: grabbing;}
+.landscape-model[data-perspective="overhead"] {cursor: default;}
+.landscape-model:focus-visible {outline: 3px solid #396579; outline-offset: -3px;}
+.landscape-model > div {width: 100%; height: 100%;}
+.landscape-model canvas, .landscape-model-poster {pointer-events: none;}
+.landscape-model .landscape-model-poster {
+  display: block; width: 100%; height: 100%; object-fit: contain; margin: 0;
+}
+.terrain-view-controls {
+  display: flex; align-items: center; flex-wrap: wrap; justify-content: center;
+  gap: 3px; font-family: var(--interface-type, "DM Sans", sans-serif);
+}
+.terrain-view-controls button {
+  display: inline-flex; align-items: center; justify-content: center; gap: .35rem;
+  border: 1px solid transparent; border-radius: .5rem; padding: .35rem;
+  width: 2.6rem; min-height: 2.6rem; background: transparent; color: #284849;
+  line-height: 1.2; cursor: pointer;
+}
+.terrain-view-controls .terrain-view-angle {width: auto; padding-inline: .55rem; font: 520 .88rem/1.2 var(--interface-type, "DM Sans",sans-serif);}
+.terrain-view-controls button:hover:enabled {background: #e5eeec;}
+.terrain-view-controls button[aria-pressed="true"] {background: #dce9e7; border-color: #9bb3b0;}
+.terrain-view-controls button:focus-visible {outline: 2px solid #2f6273; outline-offset: 1px;}
+.terrain-view-controls button:disabled {opacity: .4; cursor: default;}
+@media (max-width: 440px) {
+  .terrain-view-controls {gap: 1px;}
+  .terrain-view-controls button {width: 2.2rem; min-height: 2.75rem;}
+}

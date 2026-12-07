@@ -1,0 +1,16 @@
+.trail-eye {
+  position:absolute; inset:0; overflow:hidden; isolation:isolate; cursor:grab; touch-action:none;
+  background:linear-gradient(180deg,#7baac1 0%,#bfd4dc calc(var(--eye-horizon,46%) - 13%),#e6e8e1 var(--eye-horizon,46%),#dfdfcc 100%);
+  outline-offset:-4px;
+}
+.trail-eye:active {cursor:grabbing;}
+.trail-eye:focus-visible {outline:3px solid var(--map-route);}
+.trail-eye-raster {display:block; position:absolute; inset:0; width:100%; height:100%; pointer-events:none;}
+.trail-eye-bearing,.trail-eye-pin {
+  position:absolute; display:inline-flex; align-items:center; justify-content:center; gap:.35rem;
+  font:520 .86rem/1.25 var(--interface-type,sans-serif);
+}
+.trail-eye-bearing {left:.65rem; bottom:2.35rem; color:#fff; background:#253c39ed; border:1px solid #ffffff80; border-radius:.4rem; padding:.27rem .45rem; pointer-events:none; font-variant-numeric:tabular-nums;}
+.trail-eye-pin {max-width:65%; min-height:40px; padding:.33rem .6rem; transform:translate(-50%,-100%); border:1.5px solid var(--map-casing); border-radius:.55rem; color:white; background:var(--map-discovery); box-shadow:0 2px 7px #22372755; cursor:pointer;}
+.trail-eye-pin[data-arrived] {left:50%; top:65%; outline:1px solid var(--map-discovery); outline-offset:1px;}
+.trail-eye-pin:focus-visible {outline:3px solid #bfd2ed; outline-offset:3px;}

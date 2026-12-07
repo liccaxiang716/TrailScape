@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+.sites-local/
+*.log
+.qa/
+*.tsbuildinfo
+
+.platform-build/
+.env
+.env.*
+!.env.example
+.dev.vars*

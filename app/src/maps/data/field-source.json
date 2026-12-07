@@ -1,0 +1,113 @@
+{
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "licenseURL": "https://www.openstreetmap.org/copyright",
+  "trails": {
+    "yosemite": {
+      "source": "OpenStreetMap",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "licenseURL": "https://www.openstreetmap.org/copyright",
+      "retrievedAt": "2026-11-11T21:23:21Z",
+      "sourceURL": "https://www.openstreetmap.org/api/0.6/map?bbox=-119.615,37.736,-119.577,37.76",
+      "boundsOrder": "west,south,east,north",
+      "notes": [
+        "A bounded mapped snapshot, not a statement of current access, water, facilities or conditions.",
+        "NPS supplies the selected hiking route separately; OSM supplies surrounding physical context.",
+        "Geometry clipped to the local bbox and simplified at approximately 1 metre; original OSM IDs retained.",
+        "Tree and rock illustration motifs are symbolic; these features are actual mapped cover/landmark geometry.",
+        "Water marked intermittent or seasonal is not guaranteed to be present."
+      ],
+      "bbox": [
+        -119.615,
+        37.736,
+        -119.577,
+        37.76
+      ],
+      "featureCount": 851,
+      "counts": {
+        "amenity": 49,
+        "building": 541,
+        "forest": 23,
+        "meadow": 16,
+        "parking": 13,
+        "road": 124,
+        "rock": 45,
+        "scrub": 14,
+        "stream": 22,
+        "water": 4
+      },
+      "queryEndpoint": "https://www.openstreetmap.org/api/0.6/map",
+      "method": "GET bounded OSM map extract; full geometry of relevant incomplete multipolygons",
+      "rawExtractSHA256": "702da2bed55aa0943e1b8e5e7d0f430bf9f727fb7c49050c6907382c0c4b1c77",
+      "relationSupplements": [
+        {
+          "url": "https://www.openstreetmap.org/api/0.6/relation/8310502/full",
+          "sha256": "60748e80315b4b682d31658a5e2240251ed50971701795bb7764c7081914c7ee"
+        },
+        {
+          "url": "https://www.openstreetmap.org/api/0.6/relation/9678245/full",
+          "sha256": "e0dc8f5a1878bdaa081811c55a944aec7abbbd3e4b2e5625cab970c5d50c11d7"
+        },
+        {
+          "url": "https://www.openstreetmap.org/api/0.6/relation/13320283/full",
+          "sha256": "00dbea2e409094710f7b949c200e19e9d07f53bfe83b51a4ec0884b639d04e13"
+        },
+        {
+          "url": "https://www.openstreetmap.org/api/0.6/relation/16307973/full",
+          "sha256": "b56cdbb2fc9e4f3013d891b67f732017af83c3790800d25047c7ab3406910719"
+        },
+        {
+          "url": "https://www.openstreetmap.org/api/0.6/relation/16528982/full",
+          "sha256": "3508a97ffb114fc63337967278e0aef821cf23235a944c39ff99a9190e2b6ebb"
+        }
+      ],
+      "skippedIncompleteRelationIDs": [],
+      "overpassFallbackReason": "Primary Overpass endpoint returned HTTP 406 / TLS failure during preparation; direct primary OSM read API used for these two bounded cached extracts."
+    },
+    "joshua": {
+      "source": "OpenStreetMap",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "licenseURL": "https://www.openstreetmap.org/copyright",
+      "retrievedAt": "2026-11-11T21:23:20Z",
+      "sourceURL": "https://www.openstreetmap.org/api/0.6/map?bbox=-116.16,34.007,-116.13,34.034",
+      "boundsOrder": "west,south,east,north",
+      "notes": [
+        "A bounded mapped snapshot, not a statement of current access, water, facilities or conditions.",
+        "NPS supplies the selected hiking route separately; OSM supplies surrounding physical context.",
+        "Geometry clipped to the local bbox and simplified at approximately 1 metre; original OSM IDs retained.",
+        "Tree and rock illustration motifs are symbolic; these features are actual mapped cover/landmark geometry.",
+        "Water marked intermittent or seasonal is not guaranteed to be present."
+      ],
+      "bbox": [
+        -116.16,
+        34.007,
+        -116.13,
+        34.034
+      ],
+      "featureCount": 94,
+      "counts": {
+        "amenity": 6,
+        "building": 3,
+        "parking": 11,
+        "road": 14,
+        "rock": 46,
+        "scrub": 5,
+        "stream": 8,
+        "water": 1
+      },
+      "queryEndpoint": "https://www.openstreetmap.org/api/0.6/map",
+      "method": "GET bounded OSM map extract; full geometry of relevant incomplete multipolygons",
+      "rawExtractSHA256": "91b1c9fef285837d04d190fd8c42e192c471d3c87e2a18d9bdcb028a48096b5f",
+      "relationSupplements": [
+        {
+          "url": "https://www.openstreetmap.org/api/0.6/relation/15533394/full",
+          "sha256": "6c332470ff18de9b7e1ecfef1e1a50b08f8c9d3810f2cdf6ce92cb1c4dfc86ef"
+        }
+      ],
+      "skippedIncompleteRelationIDs": [],
+      "overpassFallbackReason": "Primary Overpass endpoint returned HTTP 406 / TLS failure during preparation; direct primary OSM read API used for these two bounded cached extracts."
+    }
+  }
+}

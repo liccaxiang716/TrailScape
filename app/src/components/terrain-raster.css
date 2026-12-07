@@ -1,0 +1,51 @@
+.terrain-raster {position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab;isolation:isolate;outline-offset:-4px}
+.terrain-raster:active {cursor:grabbing}
+.terrain-raster:focus-visible {outline:2px solid #b7cced}
+.terrain-raster-frame,.terrain-raster-frame canvas,.terrain-raster-frame > svg {position:absolute;inset:0;width:100%;height:100%}
+.terrain-raster-frame canvas {filter:drop-shadow(0 14px 13px #050d0b66)}
+.terrain-raster-frame > svg {pointer-events:none}
+.terrain-raster-pin {position:absolute;transform:translate(-50%,-50%);border:0;background:none;color:var(--map-casing);display:grid;place-items:center;width:40px;height:40px;padding:0;cursor:pointer;z-index:1}
+.terrain-raster-pin::before {content:"";position:absolute;width:26px;height:26px;border:1.5px solid var(--map-casing);border-radius:50%;background:var(--pin-ink,var(--map-finish));box-shadow:0 2px 6px #070f0bc9}
+.terrain-raster-pin[data-place="water"] { --pin-ink: #325e65; }
+.terrain-raster-pin[data-place="forest"] { --pin-ink: #425a4b; }
+.terrain-raster-pin[data-place="rock"] { --pin-ink: #485768; }
+.terrain-raster-pin[data-place="place"] { --pin-ink: var(--map-discovery); }
+.terrain-raster-pin svg {position:relative;pointer-events:none}
+.terrain-raster-pin[aria-pressed="true"],.terrain-raster-pin:focus-visible {z-index:2}
+.terrain-raster-pin[aria-pressed="true"]::before,.terrain-raster-pin:hover::before {background:var(--map-discovery)}
+.terrain-raster-pin:not(.has-interest-pin):is([aria-pressed="true"], :focus-visible)::before {
+  outline: 2px solid var(--map-discovery);
+  outline-offset: 2px;
+}
+.terrain-raster-pin[data-community="true"]::before { border-radius: 7px; background: var(--map-start); }
+.terrain-raster-pin[data-arrived]::before { background: var(--map-discovery); }
+.terrain-raster-label {position:absolute;left:50%;bottom:calc(100% - 3px);transform:translateX(-50%);max-width:160px;width:max-content;background:var(--map-casing);color:var(--map-finish);border-radius:4px;padding:3px 7px;font:550 .8rem/1.25 "DM Sans",sans-serif;box-shadow:0 1px 5px #17201766;pointer-events:none}
+
+.terrain-raster-frame { transform-origin: 0 0; }
+.terrain-raster[data-practice] .terrain-raster-frame { will-change: transform; }
+.terrain-raster[data-practice] :is(.terrain-raster-pin, .terrain-raster-trailhead) {
+  transform: translate(-50%, -50%) scale(var(--raster-mark-scale));
+}
+.raster-walker {
+  position: absolute; z-index: 3; pointer-events: none;
+  width: 31px; height: 45px; transform-origin: 50% 92%;
+  transform: translate(-50%, -92%) scale(var(--raster-mark-scale));
+  filter: drop-shadow(0 0 1.2px white) drop-shadow(0 1px 1px #182c35);
+}
+.raster-walker svg { width: 100%; height: 100%; }
+.raster-walker[data-playing="true"] .raster-walker-leg {
+  transform-origin: 14px 24px; animation: raster-hiking-step .52s ease-in-out infinite alternate;
+}
+.raster-walker[data-playing="true"] .raster-walker-leg:nth-child(2) { animation-direction: alternate-reverse; }
+@keyframes raster-hiking-step { from { transform: rotate(-16deg); } to { transform: rotate(16deg); } }
+.raster-walk-story {
+  position: absolute; z-index: 5; transform-origin: 0 0;
+  display: inline-flex; align-items: center; gap: .35rem; min-height: 40px;
+  padding: .35rem .7rem; white-space: nowrap; color: #fff; background: var(--map-discovery);
+  border: 2px solid white; border-radius: .6rem; box-shadow: 0 2px 6px #17272677;
+  font: 550 .9rem/1.2 var(--interface-type, sans-serif);
+  transform: scale(var(--raster-mark-scale)) translate(-50%, calc(-100% - 48px));
+}
+@media (prefers-reduced-motion: reduce) {
+  .raster-walker[data-playing="true"] .raster-walker-leg { animation: none; }
+}

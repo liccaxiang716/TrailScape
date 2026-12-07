@@ -1,0 +1,53 @@
+/* Reserve space around the photograph for TrailScape's controls. The provider
+   keeps its full panoramic viewport, orientation controls and attribution. */
+.landscape-stage .stop-panorama {
+  position:relative; z-index:24; grid-area:1/1; align-self:stretch; justify-self:stretch;
+  display:grid; grid-template:auto minmax(0,1fr) auto / minmax(0,1fr);
+  min-width:0; min-height:0; overflow:hidden; isolation:isolate; background:#20352e;
+  color:#fffefa; font:450 1rem/1.4 var(--interface-type,sans-serif);
+}
+.stop-panorama :is(button,summary,a,iframe):focus-visible { outline:3px solid #c4d7ee; outline-offset:-3px; }
+.stop-panorama-top { position:relative; z-index:1; grid-area:1/1; display:flex; gap:.65rem; align-items:center; padding:.55rem .7rem; color:inherit; background:#20352e; }
+.stop-panorama button,.stop-panorama a,.stop-panorama summary { font-family:inherit; }
+.stop-panorama button { cursor:pointer; }
+.stop-panorama .stop-panorama-back {
+  display:inline-flex; align-items:center; justify-content:center; flex:none; width:2.75rem; min-height:2.75rem;
+  border:1px solid #ffffff75; border-radius:.5rem; color:#fffefa; background:#243f35;
+}
+.stop-panorama-exit { margin-left:auto; }
+.stop-panorama-title span { display:block; font-size:.78rem; }
+.stop-panorama .stop-panorama-title h3 { margin:.04rem 0 0; color:inherit; font:560 1.15rem/1.14 var(--interface-type,sans-serif); }
+.stop-panorama .stop-panorama-title p { margin:.15rem 0 0; color:inherit; font-size:.82rem; line-height:1.35; }
+.stop-panorama-viewport { position:relative; grid-area:2/1; min-width:0; min-height:0; overflow:hidden; isolation:isolate; }
+.stop-panorama-frame { position:absolute; inset:0; display:block; width:100%; height:100%; min-width:0; min-height:0; border:0; }
+.stop-panorama-bottom { position:relative; z-index:1; grid-area:3/1; display:flex; flex-wrap:wrap; gap:.2rem .85rem; align-items:center; padding:.45rem .7rem; color:inherit; background:#20352e; }
+.stop-panorama-actions { display:flex; flex-wrap:wrap; gap:.35rem .5rem; align-items:center; width:100%; }
+.stop-panorama-actions .stop-panorama-story {
+  display:inline-flex; min-height:2.75rem; margin-left:auto; padding:.43rem .7rem; align-items:center; gap:.4rem;
+  border-radius:.5rem; color:#1e3a33; background:#fffef6; border:1px solid #d7dfd6; font:550 .92rem/1.2 var(--interface-type,sans-serif);
+}
+.stop-panorama-credit,.stop-panorama-source { font:470 .8rem/1.35 var(--interface-type,sans-serif); color:inherit; }
+.stop-panorama-credit summary,.stop-panorama-source {
+  display:inline-flex; align-items:center; gap:.35rem; min-height:1.75rem; cursor:pointer; text-decoration:none;
+}
+.stop-panorama-credit summary::-webkit-details-marker { display:none; }
+.stop-panorama-credit > div { max-width:min(28rem,82vw); padding:.25rem .55rem; border-radius:.35rem; color:#253e33; background:#fffef6; }
+.stop-panorama-credit a { color:inherit; text-decoration:underline; }
+.stop-panorama-actions .level-stop-sounds { margin:0; }
+.stop-panorama-actions .level-stop-sounds > svg { display:none; }
+.stop-panorama-actions .level-stop-sounds button { background:#2b493c; color:#fffef6; border-color:#a8bba9; }
+.stop-panorama-actions .level-stop-credit,.stop-panorama-actions .level-stop-error { color:inherit; }
+.stop-panorama-actions .level-stop-credit { order:3; width:100%; }
+.stop-panorama-actions .level-stop-credit summary { width:fit-content; }
+.stop-panorama-actions .level-stop-credit[open] { background:#fffef6; border-radius:.4rem; padding:.25rem .5rem; color:#244034; }
+.stop-panorama-status { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); padding:.65rem 1rem; text-align:center; border-radius:.5rem; background:#21352df2; color:white; width:max-content; max-width:90%; }
+.stop-panorama-status p { margin:0; color:inherit; }
+.stop-panorama-status button { min-height:2.75rem; margin:.4rem; padding:.3rem .65rem; color:white; background:#244238; border:1px solid #b9c9bc; border-radius:.35rem; }
+.stop-panorama[data-reading] { pointer-events:none; }
+.stop-panorama[data-reading] .stop-panorama-viewport { grid-row:1 / -1; }
+.stop-panorama[data-reading] :is(.stop-panorama-top,.stop-panorama-bottom,.stop-panorama-status) { display:none; }
+@media(max-width:600px) {
+  .stop-panorama-top { padding:.4rem .55rem; gap:.5rem; }
+  .stop-panorama-bottom { padding:.4rem .55rem; gap:.1rem .65rem; }
+  .stop-panorama-actions { gap:.25rem .35rem; }
+}

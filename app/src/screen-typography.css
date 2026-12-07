@@ -1,0 +1,201 @@
+/* The app and its controls share a type scale. The field-guide sheets and the
+   lettering inside the illustrations have their own print typography. */
+@media screen {
+  :root {
+    --interface-type: "DM Sans", system-ui, sans-serif;
+    --page-title: clamp(2rem, 1.45rem + 2.2vw, 3.25rem);
+    --panel-title: clamp(1.5rem, 1.34rem + .7vw, 2rem);
+    --section-title: clamp(1.2rem, 1.12rem + .4vw, 1.5rem);
+  }
+
+  .app-shell,
+  .walk-comparison-dialog {
+    font-family: var(--interface-type);
+  }
+
+  .app-shell .library .atlas-cover h1 {
+    max-width: 13ch;
+    margin: 0 0 clamp(1.1rem, 2vw, 1.75rem);
+    font: 480 clamp(2.45rem, 1.2rem + 5vw, 5.4rem)/1.04 var(--interface-type);
+    letter-spacing: -.025em;
+    text-wrap: balance;
+  }
+
+  .atlas-cover .atlas-card-caption strong,
+  .atlas-tile .tile-caption h3 {
+    font: 540 var(--section-title)/1.2 var(--interface-type);
+    letter-spacing: -.018em;
+  }
+
+  .library .section-heading h2,
+  .explore-page .explore-heading h1,
+  .comparison-page .comparison-heading h1,
+  .paper-toolbar .paper-title-row h1,
+  .photo-worlds .photo-title h1 {
+    font: 490 var(--page-title)/1.12 var(--interface-type);
+    letter-spacing: -.023em;
+    text-wrap: balance;
+  }
+
+  .library .section-heading h2 {
+    font-size: var(--panel-title);
+  }
+
+  .library .section-heading .count-badge {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    min-width: 1.55rem;
+    height: 1.55rem;
+    padding-inline: .35rem;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    font-size: .8125rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .app-shell :is(.trail-panel, .modal, .platform-account) h2,
+  .app-shell .trail-panel .next-up + h2,
+  .app-shell .comparison-body > h2,
+  .app-shell .landscape-stage :is(.moment-card, .floating-card, .community-panel) h3,
+  .walk-comparison-dialog .walk-comparison-header h2 {
+    font: 525 var(--panel-title)/1.2 var(--interface-type);
+    letter-spacing: -.02em;
+    text-wrap: balance;
+  }
+
+  .app-shell :is(.trail-panel, .modal) h2 em {
+    font-style: normal;
+    font-weight: inherit;
+  }
+
+  .app-shell :is(.personal-plan, .planner-map-empty, .along-list header, .world-panel, .world-library) :is(h2, h3),
+  .app-shell .modal > h3,
+  .walk-comparison-dialog .walk-comparison-title h3 {
+    font: 550 var(--section-title)/1.24 var(--interface-type);
+    letter-spacing: -.014em;
+  }
+
+  .app-shell .comparison-heading > p {
+    font: 450 1rem/1.5 var(--interface-type);
+  }
+
+  .app-shell :is(.panel-description, .small-copy, .community-intro, .story-copy, .notice-prompt),
+  .app-shell :is(.living-map-places, .platform-account, .moment-card) > p,
+  .walk-comparison-dialog .walk-comparison-copy > p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .atlas-card-caption span,
+  .atlas-tile .landscape-identity,
+  .app-shell .tile-caption p,
+  .app-shell .panel-footnote,
+  .app-shell .map-route-summary__heading p,
+  .app-shell .geo-layer-options small,
+  .app-shell .geo-map-legend p {
+    font-size: .875rem;
+    line-height: 1.45;
+  }
+
+  .app-shell .site-header nav button,
+  .app-shell :is(.account-button, .journey-mode-switch button, .atlas-park-picker button, .collection-filters button),
+  .app-shell .journey-steps button {
+    font-size: .9375rem;
+    font-weight: 520;
+    line-height: 1.3;
+    letter-spacing: 0;
+  }
+
+  .app-shell .journey-steps button[aria-current="step"] {
+    font-weight: 600;
+  }
+
+  .app-shell :is(.planner-preferences, .walk-match, .terrain-area-field, .photo-route-picker, .paper-preview-controls) select,
+  .app-shell :is(.modal, .discovery-card, .community-panel, .platform-account) :is(textarea, input:not([type="checkbox"], [type="radio"], [type="file"])) {
+    font: 400 1rem/1.5 var(--interface-type);
+  }
+
+  .app-shell :is(.planner-preferences, .walking-effort) legend,
+  .app-shell .walk-match-facts > strong {
+    font: 560 1.125rem/1.35 var(--interface-type);
+    letter-spacing: -.01em;
+  }
+
+  .app-shell :is(.route-stats, .walk-match-facts, .map-route-summary__facts) {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Four actions share the narrow rail below a map even in a wide window. */
+  .map-route-summary__actions.has-paper .map-route-summary__simulate .map-route-summary__full-label,
+  .map-route-summary__actions.has-paper .take-map-button .wide-take-label {
+    display: none;
+  }
+
+  .map-route-summary__actions.has-paper .map-route-summary__simulate .map-route-summary__compact-label,
+  .map-route-summary__actions.has-paper .take-map-button .short-take-label {
+    display: inline;
+  }
+
+  .app-shell :is(.eyebrow, .specimen-no, .geo-detail-toggles > strong) {
+    letter-spacing: .055em;
+  }
+}
+
+@media screen and (max-width: 760px) {
+  .app-shell .journey-steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding-bottom: .65rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .app-shell .journey-steps button {
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: .3rem;
+    padding: .45rem .12rem;
+    text-align: center;
+    font-size: .8125rem;
+    grid-column: auto;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  body:has(.app-shell) {
+    min-width: 0;
+  }
+
+  .app-shell .site-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .3rem;
+    min-height: 0;
+    padding-block: .75rem .25rem;
+  }
+
+  .app-shell .site-header nav {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: max-content repeat(3, minmax(min-content, 1fr)) max-content;
+    gap: .18rem;
+  }
+
+  .app-shell .site-header nav button {
+    font-size: .875rem;
+    min-width: 0;
+    min-height: 2.75rem;
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .app-shell .journey-mode-switch button,
+  .app-shell .account-button {
+    font-size: .875rem;
+  }
+
+  .app-shell .map-route-summary__actions.has-paper button {
+    flex: 1 1 auto;
+  }
+}

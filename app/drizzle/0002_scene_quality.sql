@@ -1,0 +1,1 @@
+ALTER TABLE `photo_worlds` ADD `quality` text DEFAULT 'draft' NOT NULL;
